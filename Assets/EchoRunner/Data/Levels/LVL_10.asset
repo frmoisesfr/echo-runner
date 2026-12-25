@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0013611a22214548a016ae168c386f6, type: 3}
+  m_Name: LVL_10
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelDefinition
+  title: Enjambre
+  sector: "Sector 3 \xB7 Silencio"
+  hint: 'Usa los ruidos a tu favor: van al sonido, no hacia ti.'
+  hintKeyboard: 
+  waveColor: {r: 1, g: 0.56, b: 0.9, a: 1}
+  prefab: {fileID: 6025288050083214773, guid: a71077f56e7db467c859b922fa58bdc6, type: 3}
+  progress: 0.8181818
+  parPulses: 18
+  parTime: 95
+  seed: 164

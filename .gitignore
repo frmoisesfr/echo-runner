@@ -1,0 +1,23 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uilds/*
+!/Builds/WebGL/
+*.csproj
+*.sln
+*.slnx
+*.apk
+*.aab
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+# Editores y sistema
+.vscode/
+.idea/
+.vs/
+.DS_Store
+.claude/settings.local.json

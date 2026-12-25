@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0013611a22214548a016ae168c386f6, type: 3}
+  m_Name: LVL_04
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelDefinition
+  title: Resonancia
+  sector: "Sector 1 \xB7 Penumbra"
+  hint: Emite un eco junto al resonador violeta para abrir su puerta.
+  hintKeyboard: 
+  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  prefab: {fileID: 3142525644858110021, guid: fef6acb7d96a54fb69d2af7b1586b485, type: 3}
+  progress: 0.27272728
+  parPulses: 8
+  parTime: 45
+  seed: 62

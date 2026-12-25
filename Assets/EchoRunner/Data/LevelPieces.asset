@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0277d23f2f33f46d982000461608bb9a, type: 3}
+  m_Name: LevelPieces
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelPieces
+  levelTemplate: {fileID: 5876102803899556219, guid: 3c1ba0f4683474cf9bfe5a972cf5c671, type: 3}
+  wall: {fileID: 11400000, guid: a3efdb7443b8645f8a226650aab8f670, type: 2}
+  floors:
+  - {fileID: 11400000, guid: eaf8d8f7db68c4e6a9da10b16352926b, type: 2}
+  - {fileID: 11400000, guid: 24226271e7a874259a66eb4e9cded2ac, type: 2}
+  - {fileID: 11400000, guid: 9981d50ef531b460a8c79a2c8e32a8e5, type: 2}
+  - {fileID: 11400000, guid: a67ecd0654e4745fd90afb2829354369, type: 2}
+  shard: {fileID: 1459695831032460892, guid: fb3390885de704677a60e52e894e3dec, type: 3}
+  exit: {fileID: 5713387960719895044, guid: 7b531216d2eff4d1599c0bd093a6c113, type: 3}
+  resonator: {fileID: 2253625500636917712, guid: ab90d29675f1a4a13baac2d97022df59, type: 3}
+  door: {fileID: 5272562174423280792, guid: c8473ffe588744978be005be3af6875a, type: 3}
+  spikes: {fileID: 2407905432028182077, guid: 3a99bc1af2a524d72a09dc4e075f8def, type: 3}
+  glass: {fileID: 1128178331970398220, guid: 8765b2385106941f7a8ceb8e6d222148, type: 3}
+  decoy: {fileID: 8402149151383019033, guid: 323026a020999447dbd94a5278d4df4c, type: 3}
+  hint: {fileID: 1591061363468392665, guid: c2d694a310d264f36b4a5a3e901cff1c, type: 3}
+  enemies:
+  - {fileID: 746869047315124088, guid: 4ccc7b008fdc74c9ead58495faeeb08d, type: 3}
+  - {fileID: 5398177060691640052, guid: ebc93ba21da824959b0532913a1e532a, type: 3}
+  - {fileID: 3974970889105796846, guid: b78bd8fe9ceab4ec58e46dc4bfb720ab, type: 3}

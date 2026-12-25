@@ -1,0 +1,1 @@
+{ "name": "EchoRunner.Tests.EditMode", "references": ["EchoRunner.Runtime","EchoRunner.Editor","UnityEngine.TestRunner","UnityEditor.TestRunner"], "includePlatforms": ["Editor"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

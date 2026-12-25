@@ -1,0 +1,1 @@
+{ "name": "EchoRunner.Editor", "rootNamespace": "EchoRunner.EditorTools", "references": ["EchoRunner.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

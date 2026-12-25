@@ -1,0 +1,22 @@
+# Echo Runner
+
+Juego de puzles, exploración y sigilo en un laberinto a oscuras. Cada pulso sonoro revela el camino durante unos segundos, pero también alerta a los enemigos.
+
+**Juego desarrollado por frMoisesfr**
+
+![Logotipo](Assets/EchoRunner/Art/Branding/Logo_Horizontal.png)
+
+## Abrir el proyecto
+Unity 6000.7.0f1 con URP. Abre `Assets/EchoRunner/Scenes/EchoRunner.unity` y pulsa Play. La guía para editarlo está en [Assets/EchoRunner/LEEME.md](Assets/EchoRunner/LEEME.md).
+
+## Jugar a la versión web
+La compilación está en `Builds/WebGL`. Necesita un servidor web, no se abre con doble clic:
+
+```bash
+python3 -m http.server 8080 --directory Builds/WebGL
+```
+
+Después abre http://localhost:8080.
+
+## Créditos
+Tipografía Exo 2, licencia SIL Open Font License (`Assets/EchoRunner/Fonts/Exo2-OFL.txt`).

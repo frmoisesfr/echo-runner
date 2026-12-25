@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0013611a22214548a016ae168c386f6, type: 3}
+  m_Name: LVL_05
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelDefinition
+  title: "El se\xF1uelo"
+  sector: "Sector 2 \xB7 Resonancia"
+  hint: "Recoge el se\xF1uelo y l\xE1nzalo para distraerlos."
+  hintKeyboard: "Recoge el se\xF1uelo y l\xE1nzalo con E para distraerlos."
+  waveColor: {r: 0.62, g: 0.56, b: 1, a: 1}
+  prefab: {fileID: 3450804665682443533, guid: c199abdc2391a4611ad1fbece7f3b530, type: 3}
+  progress: 0.36363637
+  parPulses: 9
+  parTime: 50
+  seed: 79

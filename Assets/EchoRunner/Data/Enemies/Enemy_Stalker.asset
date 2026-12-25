@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73ccd54d05e4447cd86b87a5a4a53b32, type: 3}
+  m_Name: Enemy_Stalker
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.EnemyConfig
+  displayName: Acechador
+  color: {r: 1, g: 0.2, b: 0.33, a: 1}
+  startsDormant: 0
+  stationary: 0
+  screams: 0
+  screamRadius: 9
+  patrolSpeed: 1.25
+  investigateSpeed: 2.1
+  chaseSpeed: 2.9
+  hearing: 1
+  senseRunning: 2.4
+  senseTouch: 1.15
+  chaseSenseMultiplier: 1.7
+  catchRadius: 0.52
+  alertTime: 0.65
+  loseTime: 1.6
+  searchTime: 3.4
+  stunTime: 3.4
+  waitAtWaypoint: 0.9
+  maxChaseTime: 7

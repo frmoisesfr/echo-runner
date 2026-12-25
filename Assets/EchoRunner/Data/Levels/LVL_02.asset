@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0013611a22214548a016ae168c386f6, type: 3}
+  m_Name: LVL_02
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelDefinition
+  title: Pasos en la sombra
+  sector: "Sector 1 \xB7 Penumbra"
+  hint: Algo escucha. Inclina el joystick a medias para ir en sigilo.
+  hintKeyboard: "Algo escucha. Mant\xE9n MAY\xDAS para ir en sigilo."
+  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  prefab: {fileID: 1229910888472356478, guid: ca61e4765e72d4af49ac256292f9a2da, type: 3}
+  progress: 0.09090909
+  parPulses: 4
+  parTime: 30
+  seed: 28

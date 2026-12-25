@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0013611a22214548a016ae168c386f6, type: 3}
+  m_Name: LVL_12
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelDefinition
+  title: "El coraz\xF3n del eco"
+  sector: "Sector 3 \xB7 Silencio"
+  hint: Todo lo que has aprendido, a oscuras.
+  hintKeyboard: 
+  waveColor: {r: 1, g: 0.56, b: 0.9, a: 1}
+  prefab: {fileID: 3171209753928623009, guid: 93ce899529a554ca2b58bc6ccf00beb2, type: 3}
+  progress: 1
+  parPulses: 21
+  parTime: 110
+  seed: 198

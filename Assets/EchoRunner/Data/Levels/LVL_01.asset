@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0013611a22214548a016ae168c386f6, type: 3}
+  m_Name: LVL_01
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.LevelDefinition
+  title: Primer eco
+  sector: "Sector 1 \xB7 Penumbra"
+  hint: "Mant\xE9n el pulgar y mu\xE9vete. Toca ECO para ver con el sonido."
+  hintKeyboard: "Mu\xE9vete con WASD o flechas. Pulsa ESPACIO para ver con el sonido."
+  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  prefab: {fileID: 59006987481933923, guid: 4327a14be8f4e4229b958c051202c512, type: 3}
+  progress: 0
+  parPulses: 4
+  parTime: 30
+  seed: 11

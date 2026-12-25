@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af63c118d7c314f8a8432b86c778871c, type: 3}
+  m_Name: PulseConfig
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.PulseConfig
+  tap:
+    radius: 4.4
+    noiseRadius: 4.4
+    speed: 9
+    intensity: 1
+    width: 0.16
+    cost: 1
+  charged:
+    radius: 9
+    noiseRadius: 9.5
+    speed: 11
+    intensity: 1.15
+    width: 0.24
+    cost: 2
+  chargeTime: 0.45
+  maxEnergy: 4
+  secondsPerCharge: 4.5
+  stepDistance: 0.8
+  runStepRadius: 1.6
+  runStepNoise: 2.1
+  sneakStepRadius: 1.15
+  stepMemory: .8
