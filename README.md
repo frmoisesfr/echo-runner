@@ -2,15 +2,17 @@
 
 Juego de puzles, exploración y sigilo en un laberinto a oscuras. Cada pulso sonoro revela el camino durante unos segundos, pero también alerta a los enemigos.
 
-**Juego desarrollado por frMoisesfr**
+**[Jugar en el navegador](https://frmoisesfr.github.io/echo-runner/)** · Juego desarrollado por frMoisesfr
 
 ![Logotipo](Assets/EchoRunner/Art/Branding/Logo_Horizontal.png)
 
 ## Abrir el proyecto
 Unity 6000.7.0f1 con URP. Abre `Assets/EchoRunner/Scenes/EchoRunner.unity` y pulsa Play. La guía para editarlo está en [Assets/EchoRunner/LEEME.md](Assets/EchoRunner/LEEME.md).
 
-## Jugar a la versión web
-La compilación está en `Builds/WebGL`. Necesita un servidor web, no se abre con doble clic:
+## Versión web
+La página publicada sale de la rama `gh-pages`, que contiene una copia de `Builds/WebGL`: para actualizarla, sustituye allí los archivos por la compilación nueva.
+
+Para probarla en local necesita un servidor web, no se abre con doble clic:
 
 ```bash
 python3 -m http.server 8080 --directory Builds/WebGL
