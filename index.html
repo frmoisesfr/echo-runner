@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#04060d">
+<meta name="description" content="Echo Runner: puzles, exploración y sigilo a oscuras. Cada pulso revela el laberinto… y te delata.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Echo Runner</title>
+<link rel="icon" href="TemplateData/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="TemplateData/favicon-32.png"><link rel="apple-touch-icon" href="TemplateData/apple-touch-icon.png"><link rel="manifest" href="TemplateData/manifest.webmanifest">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#04060d;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;background:#04060d;outline:none;-webkit-tap-highlight-color:transparent}
+#load{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:28px;background:radial-gradient(circle,#0a1a2c,#04060d 60%);color:#9fdcf2;font:600 15px system-ui,sans-serif;letter-spacing:.3em;transition:opacity .7s;z-index:2}
+#load.off{opacity:0;pointer-events:none}.s{position:relative;width:132px;height:132px;display:grid;place-items:center}.s img{width:104px;border-radius:24px}
+.s i{position:absolute;inset:0;border:2px solid #4debff;border-radius:50%;opacity:0;animation:p 2.4s infinite ease-out}.s i+i{animation-delay:.8s}.s i+i+i{animation-delay:1.6s}@keyframes p{0%{transform:scale(.6);opacity:.8}to{transform:scale(2.3);opacity:0}}
+#bar{width:min(240px,60vw);height:4px;border-radius:4px;background:#ffffff1f;overflow:hidden}#fill{height:100%;width:0;background:#4debff;transition:width .25s}#msg{letter-spacing:0;max-width:80vw;text-align:center;color:#ffb3bf}
+@media (prefers-reduced-motion:reduce){.s i{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="-1" aria-label="Echo Runner"></canvas>
+<div id="load"><div class="s"><i></i><i></i><i></i><img src="TemplateData/icon-192.png" alt=""></div><div>ECHO RUNNER</div><div id="bar"><div id="fill"></div></div><div id="msg" role="alert"></div></div>
+<script>
+const $=i=>document.getElementById(i),c=$("c");
+const config={dataUrl:"Build/WebGL.data.unityweb",frameworkUrl:"Build/WebGL.framework.js.unityweb",codeUrl:"Build/WebGL.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",companyName:"frMoisesfr",productName:"Echo Runner",productVersion:"1.0",matchWebGLToCanvasSize:true,devicePixelRatio:Math.min(window.devicePixelRatio||1,2)};
+addEventListener("contextmenu",e=>e.preventDefault());
+const s=document.createElement("script");s.src="Build/WebGL.loader.js";
+s.onerror=()=>$("msg").textContent="No se pudo cargar el juego. Recarga la página.";
+s.onload=()=>createUnityInstance(c,config,p=>$("fill").style.width=100*p+"%").then(u=>{window.unityInstance=u;$("load").classList.add("off");c.focus();setTimeout(()=>$("load").remove(),900)}).catch(e=>$("msg").textContent="No se pudo iniciar el juego: "+e);
+document.body.appendChild(s);
+</script>
+</body>
+</html>
