@@ -494,7 +494,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AdaptiveCanvas
   portrait: {x: 1080, y: 1920}
-  landscape: {x: 1920, y: 1080}
+  landscape: {x: 1600, y: 900}
 --- !u!114 &819588621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1045,7 +1045,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AdaptiveCanvas
   portrait: {x: 1080, y: 1920}
-  landscape: {x: 1920, y: 1080}
+  landscape: {x: 1600, y: 900}
 --- !u!114 &1857759771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1164,7 +1164,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AdaptiveCanvas
   portrait: {x: 1080, y: 1920}
-  landscape: {x: 1920, y: 1080}
+  landscape: {x: 1600, y: 900}
 --- !u!114 &2024190857
 MonoBehaviour:
   m_ObjectHideFlags: 0

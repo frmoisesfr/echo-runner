@@ -139,8 +139,8 @@ MonoBehaviour:
     anchorMin: {x: 0.5, y: 1}
     anchorMax: {x: 0.5, y: 1}
     pivot: {x: 0.5, y: 1}
-    position: {x: 0, y: -136}
-    size: {x: 960, y: 92}
+    position: {x: 0, y: -120}
+    size: {x: 760, y: 74}
     scale: 1
     columns: 0
 --- !u!114 &4209742647384614229

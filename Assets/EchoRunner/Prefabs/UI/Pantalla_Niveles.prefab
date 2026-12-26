@@ -516,9 +516,9 @@ MonoBehaviour:
     anchorMin: {x: 0.5, y: 0.5}
     anchorMax: {x: 0.5, y: 0.5}
     pivot: {x: 0.5, y: 0.5}
-    position: {x: 0, y: -60}
+    position: {x: 0, y: -54}
     size: {x: 1940, y: 640}
-    scale: 0.93
+    scale: 0.72
     columns: 6
 --- !u!1 &6780596474802476627
 GameObject:

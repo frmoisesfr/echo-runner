@@ -87,6 +87,7 @@ GameObject:
   - component: {fileID: 2886006845152141682}
   - component: {fileID: 4624432740208395651}
   - component: {fileID: 3368030385145395550}
+  - component: {fileID: 1642738543714555646}
   m_Layer: 5
   m_Name: Saltar
   m_TagString: Untagged
@@ -215,6 +216,34 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1642738543714555646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5745174208440086605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 691e7b5331cc749cba139049a4cb5988, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AdaptiveRect
+  portrait:
+    anchorMin: {x: 0.5, y: 0}
+    anchorMax: {x: 0.5, y: 0}
+    pivot: {x: 0.5, y: 0}
+    position: {x: 0, y: 76}
+    size: {x: 900, y: 40}
+    scale: 1
+    columns: 0
+  landscape:
+    anchorMin: {x: 0, y: 0.5}
+    anchorMax: {x: 0, y: 0.5}
+    pivot: {x: 0, y: 0.5}
+    position: {x: 50, y: -120}
+    size: {x: 460, y: 40}
+    scale: 1
+    columns: 0
 --- !u!1 &6622693303093848087
 GameObject:
   m_ObjectHideFlags: 0
@@ -336,6 +365,7 @@ GameObject:
   - component: {fileID: 8598658370593102438}
   - component: {fileID: 8266913224063784343}
   - component: {fileID: 3340418884480030145}
+  - component: {fileID: 8856674704227250203}
   m_Layer: 5
   m_Name: Consejo
   m_TagString: Untagged
@@ -464,6 +494,34 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8856674704227250203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7182599064112292255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 691e7b5331cc749cba139049a4cb5988, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AdaptiveRect
+  portrait:
+    anchorMin: {x: 0.5, y: 0}
+    anchorMax: {x: 0.5, y: 0}
+    pivot: {x: 0.5, y: 0}
+    position: {x: 0, y: 130}
+    size: {x: 900, y: 60}
+    scale: 1
+    columns: 0
+  landscape:
+    anchorMin: {x: 0, y: 0.5}
+    anchorMax: {x: 0, y: 0.5}
+    pivot: {x: 0, y: 0.5}
+    position: {x: 50, y: -60}
+    size: {x: 460, y: 60}
+    scale: 1
+    columns: 0
 --- !u!1 &7442357586870579180
 GameObject:
   m_ObjectHideFlags: 0
@@ -741,11 +799,11 @@ MonoBehaviour:
     scale: 1
     columns: 0
   landscape:
-    anchorMin: {x: 0, y: 1}
-    anchorMax: {x: 0, y: 1}
-    pivot: {x: 0, y: 1}
-    position: {x: 70, y: -70}
-    size: {x: 700, y: 230}
+    anchorMin: {x: 0, y: 0.5}
+    anchorMax: {x: 0, y: 0.5}
+    pivot: {x: 0, y: 0.5}
+    position: {x: 50, y: 110}
+    size: {x: 460, y: 230}
     scale: 1
     columns: 0
 --- !u!1 &9183221736361362008

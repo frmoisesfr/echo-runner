@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 128
+  spritePixelsToUnits: 256
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -74,7 +74,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
@@ -131,10 +131,10 @@ TextureImporter:
       name: Floor_00
       rect:
         serializedVersion: 2
-        x: 8
-        y: 8
-        width: 128
-        height: 128
+        x: 16
+        y: 16
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,10 +153,10 @@ TextureImporter:
       name: Floor_01
       rect:
         serializedVersion: 2
-        x: 152
-        y: 8
-        width: 128
-        height: 128
+        x: 304
+        y: 16
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -175,10 +175,10 @@ TextureImporter:
       name: Floor_02
       rect:
         serializedVersion: 2
-        x: 296
-        y: 8
-        width: 128
-        height: 128
+        x: 592
+        y: 16
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -197,10 +197,10 @@ TextureImporter:
       name: Floor_03
       rect:
         serializedVersion: 2
-        x: 440
-        y: 8
-        width: 128
-        height: 128
+        x: 880
+        y: 16
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -235,7 +235,7 @@ TextureImporter:
       Floor_03: 330126951
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 
+  userData: x2
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

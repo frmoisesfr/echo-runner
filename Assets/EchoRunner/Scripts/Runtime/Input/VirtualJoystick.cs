@@ -11,9 +11,17 @@ namespace EchoRunner
         [SerializeField] UnityEngine.UI.Image sneakRing;
         [SerializeField] float radius = 130f, idleAlpha = .35f;
 
-        Vector2 home, center; int pointer = int.MinValue;
+        Vector2 home, center; int pointer = int.MinValue; bool homeSet;
+        float RestAlpha => InputReader.Instance && !InputReader.Instance.UsingTouch ? 0f : idleAlpha;
 
-        void Awake() { home = baseRect.anchoredPosition; group.alpha = idleAlpha; }
+        void Awake() { if (!homeSet) home = baseRect.anchoredPosition; group.alpha = RestAlpha; }
+        void Update() { if (pointer == int.MinValue) group.alpha = Mathf.MoveTowards(group.alpha, RestAlpha, Time.unscaledDeltaTime * 2f); }
+        /// <summary>Posición de reposo, medida desde la esquina inferior del lado del pulgar.</summary>
+        public void SetHome(Vector2 fromCorner, bool right)
+        {
+            homeSet = true; baseRect.anchorMin = baseRect.anchorMax = new Vector2(right ? 1f : 0f, 0f); home = new Vector2(right ? -fromCorner.x : fromCorner.x, fromCorner.y);
+            if (pointer == int.MinValue) baseRect.anchoredPosition = home;
+        }
         void OnDisable() => Release();
 
         public void OnPointerDown(PointerEventData e)
@@ -45,7 +53,7 @@ namespace EchoRunner
             pointer = int.MinValue;
             if (knob) knob.anchoredPosition = Vector2.zero;
             if (baseRect) baseRect.anchoredPosition = home;
-            if (group) group.alpha = idleAlpha;
+            if (group) group.alpha = RestAlpha;
             if (sneakRing) sneakRing.enabled = false;
             if (InputReader.Instance) InputReader.Instance.SetVirtualMove(Vector2.zero);
         }

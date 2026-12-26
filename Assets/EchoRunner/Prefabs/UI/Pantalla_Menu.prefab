@@ -827,6 +827,7 @@ GameObject:
   - component: {fileID: 3527779393481267765}
   - component: {fileID: 67009056417415249}
   - component: {fileID: 2672753425336128753}
+  - component: {fileID: 3112067491119024040}
   m_Layer: 5
   m_Name: Credito
   m_TagString: Untagged
@@ -955,6 +956,34 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &3112067491119024040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4043187491204248721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 691e7b5331cc749cba139049a4cb5988, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AdaptiveRect
+  portrait:
+    anchorMin: {x: 0.5, y: 0}
+    anchorMax: {x: 0.5, y: 0}
+    pivot: {x: 0.5, y: 0}
+    position: {x: 0, y: 26}
+    size: {x: 900, y: 44}
+    scale: 1
+    columns: 0
+  landscape:
+    anchorMin: {x: 0.27, y: 0}
+    anchorMax: {x: 0.27, y: 0}
+    pivot: {x: 0.5, y: 0}
+    position: {x: 0, y: 18}
+    size: {x: 900, y: 44}
+    scale: 1
+    columns: 0
 --- !u!1 &4099359741078944555
 GameObject:
   m_ObjectHideFlags: 0
@@ -1263,8 +1292,8 @@ MonoBehaviour:
     anchorMin: {x: 0.74, y: 0.5}
     anchorMax: {x: 0.74, y: 0.5}
     pivot: {x: 0.5, y: 0.5}
-    position: {x: 0, y: 60}
-    size: {x: 700, y: 470}
+    position: {x: 0, y: -14}
+    size: {x: 640, y: 450}
     scale: 1
     columns: 0
 --- !u!1 &6160619113779307606
@@ -1327,12 +1356,12 @@ MonoBehaviour:
     scale: 1
     columns: 0
   landscape:
-    anchorMin: {x: 0.28, y: 0.5}
-    anchorMax: {x: 0.28, y: 0.5}
+    anchorMin: {x: 0.27, y: 0.5}
+    anchorMax: {x: 0.27, y: 0.5}
     pivot: {x: 0.5, y: 0.5}
-    position: {x: 0, y: 20}
+    position: {x: 0, y: 18}
     size: {x: 900, y: 860}
-    scale: 1
+    scale: 0.78
     columns: 0
 --- !u!1 &6249876260137173396
 GameObject:
@@ -1564,8 +1593,8 @@ MonoBehaviour:
     anchorMin: {x: 0.74, y: 0}
     anchorMax: {x: 0.74, y: 0}
     pivot: {x: 0.5, y: 0}
-    position: {x: 0, y: 80}
-    size: {x: 700, y: 120}
+    position: {x: 0, y: 22}
+    size: {x: 640, y: 92}
     scale: 1
     columns: 0
 --- !u!114 &1711071289952144093

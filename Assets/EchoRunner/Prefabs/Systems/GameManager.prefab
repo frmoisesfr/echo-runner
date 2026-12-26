@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6305201872565996083}
   - component: {fileID: 7863995399522243301}
+  - component: {fileID: 4594736425452487293}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -50,3 +51,19 @@ MonoBehaviour:
   cameraRig: {fileID: 0}
   ui: {fileID: 0}
   transition: {fileID: 0}
+--- !u!114 &4594736425452487293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1208309985075629370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0715f149480c4a108c47e8fa904b2f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.ResolutionGovernor
+  minScale: 0.6
+  slowMs: 24
+  fastMs: 18
+  window: 2
