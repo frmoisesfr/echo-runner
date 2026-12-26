@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,interactive-widget=overlays-content">
-<meta name="theme-color" content="#04060d">
+<meta name="theme-color" content="#02070d">
 <meta name="description" content="Echo Runner: puzles, exploración y sigilo a oscuras. Cada pulso revela el laberinto… y te delata.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Echo Runner</title>
 <link rel="icon" href="TemplateData/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="TemplateData/favicon-32.png"><link rel="apple-touch-icon" href="TemplateData/apple-touch-icon.png"><link rel="manifest" href="TemplateData/manifest.webmanifest">
 <style>
 :root{--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px);--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:#04060d;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}
-#c{position:fixed;inset:0;width:100%;height:100%;display:block;background:#04060d;outline:none;-webkit-tap-highlight-color:transparent}
-#load{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:28px;background:radial-gradient(circle,#0a1a2c,#04060d 60%);color:#9fdcf2;font:600 15px system-ui,sans-serif;letter-spacing:.3em;transition:opacity .7s;z-index:2}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#02070d;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;background:#02070d;outline:none;-webkit-tap-highlight-color:transparent}
+#load{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:28px;background:radial-gradient(circle,#08283a,#02070d 60%);color:#9fdcf2;font:600 15px system-ui,sans-serif;letter-spacing:.3em;transition:opacity .7s;z-index:2}
 #load.off{opacity:0;pointer-events:none}.s{position:relative;width:132px;height:132px;display:grid;place-items:center}.s img{width:104px;border-radius:24px}
 .s i{position:absolute;inset:0;border:2px solid #4debff;border-radius:50%;opacity:0;animation:p 2.4s infinite ease-out}.s i+i{animation-delay:.8s}.s i+i+i{animation-delay:1.6s}@keyframes p{0%{transform:scale(.6);opacity:.8}to{transform:scale(2.3);opacity:0}}
-#bar{width:min(240px,60vw);height:4px;border-radius:4px;background:#ffffff1f;overflow:hidden}#fill{height:100%;width:0;background:#4debff;transition:width .25s}#msg{letter-spacing:0;max-width:80vw;text-align:center;color:#ffb3bf}
+#bar{width:min(240px,60vw);height:4px;border-radius:4px;background:#ffffff1f;overflow:hidden}#fill{height:100%;width:0;background:#ffc31f;transition:width .25s}#msg{letter-spacing:0;max-width:80vw;text-align:center;color:#ffb3bf}
 @media (prefers-reduced-motion:reduce){.s i{animation:none}}
 </style>
 </head>
