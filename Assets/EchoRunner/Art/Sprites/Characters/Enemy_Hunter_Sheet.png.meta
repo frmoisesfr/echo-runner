@@ -1,0 +1,1602 @@
+fileFormatVersion: 2
+guid: e0403c3ebe6e441b0b0c57c18b443689
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8403416649231785854
+    second: Enemy_Hunter_Sheet_0
+  - first:
+      213: 2683274567672817624
+    second: Enemy_Hunter_Sheet_1
+  - first:
+      213: 6013904008522006871
+    second: Enemy_Hunter_Sheet_2
+  - first:
+      213: -1131990551052015964
+    second: Enemy_Hunter_Sheet_3
+  - first:
+      213: -6585167983682465995
+    second: Enemy_Hunter_Sheet_4
+  - first:
+      213: -6589065413872789226
+    second: Enemy_Hunter_Sheet_5
+  - first:
+      213: -1395497166329615733
+    second: Enemy_Hunter_Sheet_6
+  - first:
+      213: -631570898811131537
+    second: Enemy_Hunter_Sheet_7
+  - first:
+      213: -4651400311302894728
+    second: Enemy_Hunter_Sheet_8
+  - first:
+      213: -8256229182842383078
+    second: Enemy_Hunter_Sheet_9
+  - first:
+      213: -2606789353516925349
+    second: Enemy_Hunter_Sheet_10
+  - first:
+      213: 5279280738853684269
+    second: Enemy_Hunter_Sheet_11
+  - first:
+      213: 1740070891584818691
+    second: Enemy_Hunter_Sheet_12
+  - first:
+      213: 1000888591583352589
+    second: Enemy_Hunter_Sheet_13
+  - first:
+      213: -2050332907694276267
+    second: Enemy_Hunter_Sheet_14
+  - first:
+      213: 4702523461659138942
+    second: Enemy_Hunter_Sheet_15
+  - first:
+      213: 4078677499705648692
+    second: Enemy_Hunter_Sheet_16
+  - first:
+      213: -4298870453032553325
+    second: Enemy_Hunter_Sheet_17
+  - first:
+      213: -4510477892563608000
+    second: Enemy_Hunter_Sheet_18
+  - first:
+      213: -4720389030505822731
+    second: Enemy_Hunter_Sheet_19
+  - first:
+      213: -7733990094877053399
+    second: Enemy_Hunter_Sheet_20
+  - first:
+      213: 7100124459586405168
+    second: Enemy_Hunter_Sheet_21
+  - first:
+      213: -3926081541897326042
+    second: Enemy_Hunter_Sheet_22
+  - first:
+      213: 8301607374327049542
+    second: Enemy_Hunter_Sheet_23
+  - first:
+      213: -1366992528316800109
+    second: Enemy_Hunter_Sheet_24
+  - first:
+      213: -7491514877131229847
+    second: Enemy_Hunter_Sheet_25
+  - first:
+      213: 5577701909798307637
+    second: Enemy_Hunter_Sheet_26
+  - first:
+      213: 7979082794489028105
+    second: Enemy_Hunter_Sheet_27
+  - first:
+      213: 1312134059397217191
+    second: Enemy_Hunter_Sheet_28
+  - first:
+      213: 4303143438809238886
+    second: Enemy_Hunter_Sheet_29
+  - first:
+      213: -5459899367751448694
+    second: Enemy_Hunter_Sheet_30
+  - first:
+      213: 6171848736826599289
+    second: Enemy_Hunter_Sheet_31
+  - first:
+      213: -8149186302599058529
+    second: Enemy_Hunter_Sheet_32
+  - first:
+      213: -2817480851833488197
+    second: Enemy_Hunter_Sheet_33
+  - first:
+      213: 3754959090827388439
+    second: Enemy_Hunter_Sheet_34
+  - first:
+      213: -265187252301112574
+    second: Enemy_Hunter_Sheet_35
+  - first:
+      213: 3043966502160927358
+    second: Enemy_Hunter_Sheet_36
+  - first:
+      213: -378031137150673875
+    second: Enemy_Hunter_Sheet_37
+  - first:
+      213: 9066722111955716767
+    second: Enemy_Hunter_Sheet_38
+  - first:
+      213: -7474995890892997946
+    second: Enemy_Hunter_Sheet_39
+  - first:
+      213: 5134743707123901981
+    second: Enemy_Hunter_Sheet_40
+  - first:
+      213: 1383008891894007298
+    second: Enemy_Hunter_Sheet_41
+  - first:
+      213: -4001568100656615858
+    second: Enemy_Hunter_Sheet_42
+  - first:
+      213: -7413340871356681923
+    second: Enemy_Hunter_Sheet_43
+  - first:
+      213: 1652132557555635105
+    second: Enemy_Hunter_Sheet_44
+  - first:
+      213: 3582082257921032370
+    second: Enemy_Hunter_Sheet_45
+  - first:
+      213: -3633286130270878162
+    second: Enemy_Hunter_Sheet_46
+  - first:
+      213: -6926837610526810702
+    second: Enemy_Hunter_Sheet_47
+  - first:
+      213: -4575149020821019541
+    second: Enemy_Hunter_Sheet_48
+  - first:
+      213: -2382349892845707327
+    second: Enemy_Hunter_Sheet_49
+  - first:
+      213: 6289533032619255826
+    second: Enemy_Hunter_Sheet_50
+  - first:
+      213: 5934151390263304298
+    second: Enemy_Hunter_Sheet_51
+  - first:
+      213: 4788522255064215804
+    second: Enemy_Hunter_Sheet_52
+  - first:
+      213: 4531522021697753598
+    second: Enemy_Hunter_Sheet_53
+  - first:
+      213: -7436619305638646897
+    second: Enemy_Hunter_Sheet_54
+  - first:
+      213: 8630093123765384524
+    second: Enemy_Hunter_Sheet_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_00_N_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804c1733390a44c10a4fff3244283670
+      internalID: 2094535127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_01_N_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c601fdf6c7b453b81586b3aeefc92c
+      internalID: 958642593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_02_N_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 842284e53b0e942568585c05bbbeb329
+      internalID: 315114174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_03_N_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b724591d4dc0c4b898a6af319e99c2f6
+      internalID: 918068423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_04_N_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c8faf6cbb2f4994a3102fc52558475
+      internalID: -760776845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_05_N_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 163f3df535ec54693a656f5170e601bf
+      internalID: -285711034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_06_N_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46aa1efb7af11493a99e3135968720a1
+      internalID: 2147449408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_07_NO_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17fa59065cb44ac7919a867bb252380
+      internalID: -619731360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_08_NO_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3047ac5839f64060810af584ef89184
+      internalID: 919304493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_09_NO_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0faf46c2edf84eaf86e90cd9f1f782f
+      internalID: 314562778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_10_NO_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac4baa24079247ecbaec5d3fd181806
+      internalID: -2068853661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_11_NO_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06838f94f87ec443abc864e341feaced
+      internalID: 728454993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_12_NO_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cdd255b98ca04dabaf62fdf2456828a
+      internalID: -442161272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_13_NO_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 031b4322093fe4b7d9fa3394c1ecf495
+      internalID: -1363126715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_14_O_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545dcdd7b091948e983f5d3d6173afe4
+      internalID: -1153069287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_15_O_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8038d9404c855408f8cd92480ea48a21
+      internalID: -870057225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_16_O_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66300d32ea8ce4570b0d4984a71c91a7
+      internalID: -1071137782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_17_O_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a9caecb9993c4302babe93410103a80
+      internalID: -506084393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_18_O_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4dae11a6180f41d6aa5de36f5bba090
+      internalID: 37649038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_19_O_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec25e3b911384206b4cdcd8645da8f4
+      internalID: 1458713654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_20_O_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f881d706fcf14e3fa900aeaa84ca19d
+      internalID: 1684992878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_21_SO_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c36f680a0de4df69e68089a975a695
+      internalID: -107354669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_22_SO_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f0fd6cb47234ac7a37d1d6f482509c
+      internalID: -12496224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_23_SO_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f541c735c89554abaa13c75bbbd81461
+      internalID: 908930078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_24_SO_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f30f3a85975b41a3b0e36458c7147d2
+      internalID: -1689678876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_25_SO_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f459b64ecf2a7496c9adcf9fa94aa7cf
+      internalID: 918714297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_26_SO_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee872f37a6704f41be39c129a9a8102
+      internalID: -2102513176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_27_SO_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4239a72db4c14dd7beba437cd2f08ae
+      internalID: -814100056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_28_S_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7730113d2d365420ba88392e19f88a92
+      internalID: -120185785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_29_S_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61027ac8f22cf44da851830ad85230e3
+      internalID: 1858493190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_30_S_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e16e83d493b48698710c70c5234797
+      internalID: 1940808010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_31_S_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c146e82ed54cd498e8ed92c2e7ea69cc
+      internalID: -1502848983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_32_S_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025af25c480064ff29fb5deb8ac0f940
+      internalID: 1885503014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_33_S_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f407fd648291e430a8630565da4220c1
+      internalID: -1362609844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_34_S_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 165000eff67584434b9189f65e520a09
+      internalID: -645825997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_35_SE_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e3b8dd605b4240ccb1f3893ecb69c7b
+      internalID: -428972806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_36_SE_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5b4605bf10a431ea6d905bd3b1a188
+      internalID: 1375227138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_37_SE_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a738e8fdff8d644afa2a832b74710bb1
+      internalID: 1032441033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_38_SE_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12fe2cf0bee34a5ab6a7f7d1dbf20b5
+      internalID: -72854520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_39_SE_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49b4179c13fb4d4d944b7873e56fe03
+      internalID: 463604417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_40_SE_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fca5108e01c4e6c9c5655be212ff79
+      internalID: -1291074738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_41_SE_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00828f329a025435bacc7f554c2426e3
+      internalID: -82230686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_42_E_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e9a8a484117b4d828656c97b5e2be81
+      internalID: -164321441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_43_E_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c02259deece847bbb92622d495855e1
+      internalID: 562852545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_44_E_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cb3907425a048159d2339b3f868d5d
+      internalID: -1972220743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_45_E_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43159ba0d2f5c47f78407a11ff605316
+      internalID: 1795788725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_46_E_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe9cea4210d743ab8de7b92a4c6f6dd
+      internalID: -416893168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_47_E_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dc77302809ab48519bee98493c61e9c
+      internalID: -1011708650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_48_E_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce9ccdd80cac484baaec3f1d7885d76
+      internalID: 343176691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_49_NE_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd066ccf9ca024ad0bc67fd55a346292
+      internalID: -517843233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_50_NE_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 472c55bcb16fe466e92d83a036f99d4e
+      internalID: -1626556182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_51_NE_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d737738e457470db4229c2ef1909e8
+      internalID: 479643894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_52_NE_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2c897997a9d4457ba2b7654d0416c4
+      internalID: -1170936350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_53_NE_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37d7088decf0149dc9cc7975db17d647
+      internalID: 14428216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_54_NE_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e0122516e66d41f19dc706e7353c196
+      internalID: -973950620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Hunter_Sheet_55_NE_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ff0a75fa42646ec98e4918662b1bd0
+      internalID: 1423230479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d3e71468faaec46ef9ae3e1d635e7518
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_Hunter_Sheet_00_N_quieto: 2094535127
+      Enemy_Hunter_Sheet_01_N_paso1: 958642593
+      Enemy_Hunter_Sheet_02_N_paso2: 315114174
+      Enemy_Hunter_Sheet_03_N_paso3: 918068423
+      Enemy_Hunter_Sheet_04_N_paso4: -760776845
+      Enemy_Hunter_Sheet_05_N_paso5: -285711034
+      Enemy_Hunter_Sheet_06_N_paso6: 2147449408
+      Enemy_Hunter_Sheet_07_NO_quieto: -619731360
+      Enemy_Hunter_Sheet_08_NO_paso1: 919304493
+      Enemy_Hunter_Sheet_09_NO_paso2: 314562778
+      Enemy_Hunter_Sheet_10_NO_paso3: -2068853661
+      Enemy_Hunter_Sheet_11_NO_paso4: 728454993
+      Enemy_Hunter_Sheet_12_NO_paso5: -442161272
+      Enemy_Hunter_Sheet_13_NO_paso6: -1363126715
+      Enemy_Hunter_Sheet_14_O_quieto: -1153069287
+      Enemy_Hunter_Sheet_15_O_paso1: -870057225
+      Enemy_Hunter_Sheet_16_O_paso2: -1071137782
+      Enemy_Hunter_Sheet_17_O_paso3: -506084393
+      Enemy_Hunter_Sheet_18_O_paso4: 37649038
+      Enemy_Hunter_Sheet_19_O_paso5: 1458713654
+      Enemy_Hunter_Sheet_20_O_paso6: 1684992878
+      Enemy_Hunter_Sheet_21_SO_quieto: -107354669
+      Enemy_Hunter_Sheet_22_SO_paso1: -12496224
+      Enemy_Hunter_Sheet_23_SO_paso2: 908930078
+      Enemy_Hunter_Sheet_24_SO_paso3: -1689678876
+      Enemy_Hunter_Sheet_25_SO_paso4: 918714297
+      Enemy_Hunter_Sheet_26_SO_paso5: -2102513176
+      Enemy_Hunter_Sheet_27_SO_paso6: -814100056
+      Enemy_Hunter_Sheet_28_S_quieto: -120185785
+      Enemy_Hunter_Sheet_29_S_paso1: 1858493190
+      Enemy_Hunter_Sheet_30_S_paso2: 1940808010
+      Enemy_Hunter_Sheet_31_S_paso3: -1502848983
+      Enemy_Hunter_Sheet_32_S_paso4: 1885503014
+      Enemy_Hunter_Sheet_33_S_paso5: -1362609844
+      Enemy_Hunter_Sheet_34_S_paso6: -645825997
+      Enemy_Hunter_Sheet_35_SE_quieto: -428972806
+      Enemy_Hunter_Sheet_36_SE_paso1: 1375227138
+      Enemy_Hunter_Sheet_37_SE_paso2: 1032441033
+      Enemy_Hunter_Sheet_38_SE_paso3: -72854520
+      Enemy_Hunter_Sheet_39_SE_paso4: 463604417
+      Enemy_Hunter_Sheet_40_SE_paso5: -1291074738
+      Enemy_Hunter_Sheet_41_SE_paso6: -82230686
+      Enemy_Hunter_Sheet_42_E_quieto: -164321441
+      Enemy_Hunter_Sheet_43_E_paso1: 562852545
+      Enemy_Hunter_Sheet_44_E_paso2: -1972220743
+      Enemy_Hunter_Sheet_45_E_paso3: 1795788725
+      Enemy_Hunter_Sheet_46_E_paso4: -416893168
+      Enemy_Hunter_Sheet_47_E_paso5: -1011708650
+      Enemy_Hunter_Sheet_48_E_paso6: 343176691
+      Enemy_Hunter_Sheet_49_NE_quieto: -517843233
+      Enemy_Hunter_Sheet_50_NE_paso1: -1626556182
+      Enemy_Hunter_Sheet_51_NE_paso2: 479643894
+      Enemy_Hunter_Sheet_52_NE_paso3: -1170936350
+      Enemy_Hunter_Sheet_53_NE_paso4: 14428216
+      Enemy_Hunter_Sheet_54_NE_paso5: -973950620
+      Enemy_Hunter_Sheet_55_NE_paso6: 1423230479
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

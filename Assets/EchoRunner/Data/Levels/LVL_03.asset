@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 1 \xB7 Penumbra"
   hint: "Los cristales delatan. Cr\xFAzalos en sigilo."
   hintKeyboard: 
-  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  waveColor: {r: 0.16, g: 0.84, b: 1, a: 1}
   prefab: {fileID: 1828535004751784297, guid: f99e8d02894db4af9a59611ee09cd8f7, type: 3}
   progress: 0.18181819
   parPulses: 4

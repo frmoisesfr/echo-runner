@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 1 \xB7 Penumbra"
   hint: "Mant\xE9n el pulgar y mu\xE9vete. Toca ECO para ver con el sonido."
   hintKeyboard: "Mu\xE9vete con WASD o flechas. Pulsa ESPACIO para ver con el sonido."
-  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  waveColor: {r: 0.16, g: 0.84, b: 1, a: 1}
   prefab: {fileID: 59006987481933923, guid: 4327a14be8f4e4229b958c051202c512, type: 3}
   progress: 0
   parPulses: 4

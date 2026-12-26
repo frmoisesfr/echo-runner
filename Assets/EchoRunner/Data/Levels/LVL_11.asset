@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 3 \xB7 Silencio"
   hint: "Aqu\xED el eco se olvida deprisa."
   hintKeyboard: 
-  waveColor: {r: 1, g: 0.56, b: 0.9, a: 1}
+  waveColor: {r: 0.2, g: 0.95, b: 0.88, a: 1}
   prefab: {fileID: 7803728391036419583, guid: d96f4bb0564e441b2bc06c339fede8ab, type: 3}
   progress: 0.90909094
   parPulses: 25

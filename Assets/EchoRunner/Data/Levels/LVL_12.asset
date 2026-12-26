@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 3 \xB7 Silencio"
   hint: Todo lo que has aprendido, a oscuras.
   hintKeyboard: 
-  waveColor: {r: 1, g: 0.56, b: 0.9, a: 1}
+  waveColor: {r: 0.2, g: 0.95, b: 0.88, a: 1}
   prefab: {fileID: 3171209753928623009, guid: 93ce899529a554ca2b58bc6ccf00beb2, type: 3}
   progress: 1
   parPulses: 21

@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Demostraci\xF3n interactiva"
   hint: 'Prueba la onda: cambia su alcance, velocidad y memoria.'
   hintKeyboard: 
-  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  waveColor: {r: 0.16, g: 0.84, b: 1, a: 1}
   prefab: {fileID: 1373778276019205696, guid: 895bdab68cc72468aad7ef40926a1d57, type: 3}
   progress: 0.3
   parPulses: 10

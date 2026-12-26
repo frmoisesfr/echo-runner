@@ -1,16 +1,16 @@
 fileFormatVersion: 2
-guid: 929cad8b199b2424a865f78d2bcec02a
+guid: c0de949b769be4da79beb3e22fae4ae0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8532222973092014350
-    second: Enemy_Leg_0
+      213: -1993822144793426920
+    second: Menu_Explorador_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
-    sRGBTexture: 0
+    sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
     borderMipMap: 0
@@ -48,14 +48,14 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 256
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
-  spriteGenerateFallbackPhysicsShape: 0
+  spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationMethod: 0
   spriteTessellationDetail: -1
   spriteGeometrySubdivision: -1
@@ -74,7 +74,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 4096
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Enemy_Leg_0
+      name: Menu_Explorador_0
       rect:
         serializedVersion: 2
-        x: 14
-        y: 0
-        width: 44
-        height: 64
+        x: 3
+        y: 5
+        width: 304
+        height: 496
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e09a39f969b886670800000000000000
-      internalID: 8532222973092014350
+      spriteID: 814c742b2558454e0800000000000000
+      internalID: -1993822144793426920
       vertices: []
       indices: 
       edges: []
@@ -163,10 +163,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Enemy_Leg_0: 8532222973092014350
+      Menu_Explorador_0: -1993822144793426920
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: x2
+  userData: 
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

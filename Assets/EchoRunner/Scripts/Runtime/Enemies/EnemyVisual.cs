@@ -2,26 +2,24 @@ using UnityEngine;
 
 namespace EchoRunner
 {
-    /// <summary>Animación procedural del enemigo: patas, respiración, ojos y señales de alerta por estado.</summary>
+    /// <summary>Criatura en penumbra: dibujo por dirección y paso, respiración y ojos que cambian de color según su estado.</summary>
     public class EnemyVisual : MonoBehaviour
     {
         [SerializeField] EnemyBrain brain;
         [SerializeField] Transform bodyRoot;
-        [SerializeField] SpriteRenderer body;
+        [SerializeField] DirectionalSprite sprite;
         [SerializeField] SpriteRenderer[] eyes;
-        [SerializeField] Transform[] legs;
+        [SerializeField, Tooltip("Ojo derecho sobre el modelo: x derecha, y arriba, z delante")] Vector3 eyePosition = new(.1f, 1.42f, .7f);
         [SerializeField] SpriteRenderer aura, alertIcon;
-        [SerializeField] float legSwing = 22f;
+        [SerializeField, Tooltip("Color del cuerpo en calma; al detectar se acerca al color de peligro")] Color skin = new(.42f, .74f, .92f);
+        [SerializeField] float stride = 7f;
 
-        Color color; float phase, angle, glow, stepTimer; Quaternion[] legRest; SpriteRenderer[] legSprites; Vector3 iconRest;
+        static readonly Color Calm = new(.45f, .95f, 1f), Heard = new(1f, .74f, .2f), Hunting = new(1f, .2f, .28f);
+        Color color, eyeColor = Calm; float phase, angle, glow, stepTimer; Vector3 iconRest;
 
         void Awake()
         {
-            color = brain.Config.color;
-            legRest = new Quaternion[legs.Length]; for (int i = 0; i < legs.Length; i++) legRest[i] = legs[i].localRotation;
-            iconRest = alertIcon.transform.localScale; alertIcon.enabled = false;
-            legSprites = System.Array.ConvertAll(legs, l => l.GetComponent<SpriteRenderer>());
-            foreach (var l in legSprites) SetColor(l, 0f);
+            color = brain.Config.color; iconRest = alertIcon.transform.localScale; alertIcon.enabled = false; Paint(sprite.Renderer, skin, 0f);
         }
 
         void OnEnable() => brain.Machine.Changed += OnState;
@@ -41,7 +39,8 @@ namespace EchoRunner
             Tween.To(alertIcon, .3f, t => { var k = c; k.a = 1f - t; alertIcon.color = k; }, Ease.Linear, .9f, false, () => alertIcon.enabled = false);
         }
 
-        void SetColor(SpriteRenderer r, float a) { if (!r) return; var c = color; c.a = a; r.color = c; }
+        static void Paint(SpriteRenderer r, Color c, float a) { c.a = a; r.color = c; }
+        static Color EyesFor(EnemyStateId s) => s switch { EnemyStateId.Chase => Hunting, EnemyStateId.Alert or EnemyStateId.Investigate or EnemyStateId.Search => Heard, _ => Calm };
 
         void Update()
         {
@@ -50,22 +49,26 @@ namespace EchoRunner
             float target = Vector2.SignedAngle(Vector2.up, motor.Facing);
             angle = Mathf.LerpAngle(angle, target, 1f - Mathf.Exp(-(state == EnemyStateId.Chase ? 16f : 8f) * dt));
             float wobble = state == EnemyStateId.Stunned ? Mathf.Sin(Time.time * 26f) * 14f : state == EnemyStateId.Alert ? Mathf.Sin(Time.time * 50f) * 4f : 0f;
-            bodyRoot.localRotation = Quaternion.Euler(0, 0, angle + wobble);
+            bodyRoot.localRotation = Quaternion.Euler(0, 0, wobble);
 
-            float speed = motor.CurrentSpeed; phase += dt * (2f + speed * 7f);
-            for (int i = 0; i < legs.Length; i++) legs[i].localRotation = legRest[i] * Quaternion.Euler(0, 0, Mathf.Sin(phase + i * 2.1f) * legSwing * Mathf.Clamp01(.15f + speed));
-            float breath = 1f + Mathf.Sin(Time.time * (state == EnemyStateId.Dormant ? 1.2f : 3f)) * (state == EnemyStateId.Dormant ? .07f : .03f);
-            body.transform.localScale = new Vector3(breath, 2f - breath, 1f);
+            float speed = motor.CurrentSpeed; phase += dt * speed * stride; sprite.Show(angle, phase, speed > .15f);
+            float breath = Mathf.Sin(Time.time * (state == EnemyStateId.Dormant ? 1.2f : 3f)) * (state == EnemyStateId.Dormant ? .05f : .025f);
+            sprite.transform.localScale = new Vector3(1f - breath * .5f, 1f + breath, 1f);
 
-            glow = Mathf.MoveTowards(glow, GlowFor(state), dt * 3.5f);
-            SetColor(body, glow * .75f);
-            for (int i = 0; i < legs.Length; i++) SetColor(legSprites[i], glow * .6f);
+            glow = Mathf.MoveTowards(glow, GlowFor(state), dt * 3.5f); eyeColor = Color.Lerp(eyeColor, EyesFor(state), 1f - Mathf.Exp(-12f * dt));
             float dist = brain.Player ? Vector2.Distance(brain.Player.Position, motor.Position) : 99f;
-            // los ojos se intuyen al acercarse: peligro legible sin gastar un pulso
+            // se intuye al acercarse: peligro legible sin gastar un pulso
             float near = Mathf.InverseLerp(4.2f, 1.6f, dist) * (state == EnemyStateId.Dormant ? .25f : .8f);
-            float blink = Mathf.Repeat(Time.time + angle * .01f, 3.7f) < .12f ? .1f : 1f;
-            foreach (var e in eyes) SetColor(e, Mathf.Max(near, glow * 1.4f) * blink);
-            var a = color; a.a = glow * .22f; aura.color = a;
+            Paint(sprite.Renderer, Color.Lerp(skin, color, glow * .45f), Mathf.Max(glow * .7f, near * .28f));
+            float blink = Mathf.Repeat(Time.time + phase * .01f, 3.7f) < .12f ? .1f : 1f, shine = Mathf.Max(near, glow * 1.4f) * blink;
+            for (int i = 0; i < eyes.Length; i++)
+            {
+                float side = i == 0 ? -1f : 1f; eyes[i].enabled = sprite.FacesCamera(new Vector3(side * .7f, 0f, 1f)); if (!eyes[i].enabled) continue;
+                eyes[i].transform.localPosition = sprite.Project(new Vector3(side * eyePosition.x, eyePosition.y, eyePosition.z)); Paint(eyes[i], eyeColor, shine);
+            }
+            Paint(aura, color, glow * .22f);
+            // quien está más abajo en la pantalla tapa al que está detrás
+            if (brain.Player) { int order = motor.Position.y < brain.Player.Position.y ? 13 : 3; sprite.Renderer.sortingOrder = order; foreach (var e in eyes) e.sortingOrder = order + 1; }
 
             Steps(state, speed, dist, dt);
         }

@@ -49,12 +49,13 @@ void EchoReveal_float(float3 PositionWS, out float Afterglow, out float Front, o
         float fade = saturate(1.0 - age / max(shape.y, 0.001));
         float g = step(0.0, behind) * fade * fade * reach;
 
-        // 5) frente: borde delantero nitido, cola larga y dos ecos secundarios
-        float w = behind > 0.0 ? shape.w * 2.6 : shape.w * 0.45;
+        // 5) frente: borde delantero nítido y un tren de anillos concéntricos que se apaga detrás
+        float w = behind > 0.0 ? shape.w * 2.2 : shape.w * 0.45;
         float f = exp(-(behind * behind) / (w * w));
-        float b1 = behind - shape.w * 5.0;
-        float b2 = behind - shape.w * 9.0;
-        f += (0.35 * exp(-(b1 * b1) / (shape.w * shape.w)) + 0.15 * exp(-(b2 * b2) / (shape.w * shape.w)));
+        float gap = 0.20 + shape.w * 0.65;
+        float comb = 0.5 + 0.5 * cos(6.28318 * behind / gap);
+        comb *= comb; comb *= comb; comb *= comb;
+        f += step(gap * 0.5, behind) * comb * 0.85 * exp(-behind / (gap * 7.0));
         f *= reach;
 
         float k = g + f;

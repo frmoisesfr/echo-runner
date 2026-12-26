@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 2 \xB7 Resonancia"
   hint: "Recoge el se\xF1uelo y l\xE1nzalo para distraerlos."
   hintKeyboard: "Recoge el se\xF1uelo y l\xE1nzalo con E para distraerlos."
-  waveColor: {r: 0.62, g: 0.56, b: 1, a: 1}
+  waveColor: {r: 0.16, g: 0.7, b: 1, a: 1}
   prefab: {fileID: 3450804665682443533, guid: c199abdc2391a4611ad1fbece7f3b530, type: 3}
   progress: 0.36363637
   parPulses: 9

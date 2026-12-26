@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 2 \xB7 Resonancia"
   hint: "El centinela no se mueve, pero su grito avisa a los dem\xE1s."
   hintKeyboard: 
-  waveColor: {r: 0.62, g: 0.56, b: 1, a: 1}
+  waveColor: {r: 0.16, g: 0.7, b: 1, a: 1}
   prefab: {fileID: 1314632718601464226, guid: 4ceb29c45c079408184622c766c1bbef, type: 3}
   progress: 0.54545456
   parPulses: 12

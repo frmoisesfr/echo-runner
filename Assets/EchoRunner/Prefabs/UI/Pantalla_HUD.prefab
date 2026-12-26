@@ -729,7 +729,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.03, g: 0.07, b: 0.13, a: 0.9}
+  m_Color: {r: 0.02, g: 0.062, b: 0.095, a: 0.9}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1456,7 +1456,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.03, g: 0.05, b: 0.1, a: 0.82}
+  m_Color: {r: 0.02, g: 0.062, b: 0.095, a: 0.82}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1776,7 +1776,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.04, g: 0.12, b: 0.1, a: 0.85}
+  m_Color: {r: 0.02, g: 0.062, b: 0.095, a: 0.85}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2520,6 +2520,10 @@ MonoBehaviour:
   sneakGroup: {fileID: 8222946510628885175}
   joystick: {fileID: 166914536728843661}
   actions: {fileID: 1204504117441595983}
+  stickPortrait: {x: 250, y: 300}
+  stickLandscape: {x: 220, y: 180}
+  decoyPortrait: {x: 20, y: 440}
+  decoyLandscape: {x: -235, y: 120}
   energyOn: {r: 0.3, g: 0.92, b: 1, a: 1}
   energyOff: {r: 1, g: 1, b: 1, a: 0.12}
   calm: {r: 0.45, g: 0.6, b: 0.75, a: 1}
@@ -2660,7 +2664,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.05, g: 0.09, b: 0.08, a: 0.9}
+  m_Color: {r: 0.02, g: 0.062, b: 0.095, a: 0.9}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 3 \xB7 Silencio"
   hint: 'Usa los ruidos a tu favor: van al sonido, no hacia ti.'
   hintKeyboard: 
-  waveColor: {r: 1, g: 0.56, b: 0.9, a: 1}
+  waveColor: {r: 0.2, g: 0.95, b: 0.88, a: 1}
   prefab: {fileID: 6025288050083214773, guid: a71077f56e7db467c859b922fa58bdc6, type: 3}
   progress: 0.8181818
   parPulses: 18

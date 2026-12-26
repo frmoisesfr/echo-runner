@@ -1,0 +1,1602 @@
+fileFormatVersion: 2
+guid: 2308f43bd4f074fc9b3fb92c2ad972fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7653853389289169491
+    second: Enemy_Sentinel_Sheet_0
+  - first:
+      213: -5416734356845996255
+    second: Enemy_Sentinel_Sheet_1
+  - first:
+      213: 1258552545357808209
+    second: Enemy_Sentinel_Sheet_2
+  - first:
+      213: -5339313705747335717
+    second: Enemy_Sentinel_Sheet_3
+  - first:
+      213: 4871812872495004345
+    second: Enemy_Sentinel_Sheet_4
+  - first:
+      213: 6079153547841137406
+    second: Enemy_Sentinel_Sheet_5
+  - first:
+      213: 5948442172199901284
+    second: Enemy_Sentinel_Sheet_6
+  - first:
+      213: 5217095516704558330
+    second: Enemy_Sentinel_Sheet_7
+  - first:
+      213: 6292690144654599655
+    second: Enemy_Sentinel_Sheet_8
+  - first:
+      213: -6246181060108302300
+    second: Enemy_Sentinel_Sheet_9
+  - first:
+      213: -2441924921755394272
+    second: Enemy_Sentinel_Sheet_10
+  - first:
+      213: 3496272242679639070
+    second: Enemy_Sentinel_Sheet_11
+  - first:
+      213: 2901082701170618821
+    second: Enemy_Sentinel_Sheet_12
+  - first:
+      213: 4013891696817865555
+    second: Enemy_Sentinel_Sheet_13
+  - first:
+      213: 2073270212505908076
+    second: Enemy_Sentinel_Sheet_14
+  - first:
+      213: 1257177848528669656
+    second: Enemy_Sentinel_Sheet_15
+  - first:
+      213: 2140221126174052886
+    second: Enemy_Sentinel_Sheet_16
+  - first:
+      213: -5140696364716874963
+    second: Enemy_Sentinel_Sheet_17
+  - first:
+      213: 766932261035254252
+    second: Enemy_Sentinel_Sheet_18
+  - first:
+      213: 8361517393676635703
+    second: Enemy_Sentinel_Sheet_19
+  - first:
+      213: 3022665480218387332
+    second: Enemy_Sentinel_Sheet_20
+  - first:
+      213: 8114027365078546073
+    second: Enemy_Sentinel_Sheet_21
+  - first:
+      213: -8211537382425464727
+    second: Enemy_Sentinel_Sheet_22
+  - first:
+      213: -5802908094608684540
+    second: Enemy_Sentinel_Sheet_23
+  - first:
+      213: -1215087205969867902
+    second: Enemy_Sentinel_Sheet_24
+  - first:
+      213: -8043308143795087554
+    second: Enemy_Sentinel_Sheet_25
+  - first:
+      213: -8941218410108261875
+    second: Enemy_Sentinel_Sheet_26
+  - first:
+      213: -4343097490812245450
+    second: Enemy_Sentinel_Sheet_27
+  - first:
+      213: 5070839873451231287
+    second: Enemy_Sentinel_Sheet_28
+  - first:
+      213: 3404506674345122354
+    second: Enemy_Sentinel_Sheet_29
+  - first:
+      213: -8936892007903496576
+    second: Enemy_Sentinel_Sheet_30
+  - first:
+      213: 3464067445329714429
+    second: Enemy_Sentinel_Sheet_31
+  - first:
+      213: 2344421270092000045
+    second: Enemy_Sentinel_Sheet_32
+  - first:
+      213: -8946392124539464245
+    second: Enemy_Sentinel_Sheet_33
+  - first:
+      213: -6522735728441718377
+    second: Enemy_Sentinel_Sheet_34
+  - first:
+      213: -2782654960304238106
+    second: Enemy_Sentinel_Sheet_35
+  - first:
+      213: 6160722124609083884
+    second: Enemy_Sentinel_Sheet_36
+  - first:
+      213: 6509093295456608141
+    second: Enemy_Sentinel_Sheet_37
+  - first:
+      213: 927612898837234373
+    second: Enemy_Sentinel_Sheet_38
+  - first:
+      213: 7116857442967324448
+    second: Enemy_Sentinel_Sheet_39
+  - first:
+      213: 5516773632316987693
+    second: Enemy_Sentinel_Sheet_40
+  - first:
+      213: 963114980592586503
+    second: Enemy_Sentinel_Sheet_41
+  - first:
+      213: -7710268769775316259
+    second: Enemy_Sentinel_Sheet_42
+  - first:
+      213: 2292786901765150265
+    second: Enemy_Sentinel_Sheet_43
+  - first:
+      213: 4746004972280080149
+    second: Enemy_Sentinel_Sheet_44
+  - first:
+      213: -4596347626872950636
+    second: Enemy_Sentinel_Sheet_45
+  - first:
+      213: 244387950432916358
+    second: Enemy_Sentinel_Sheet_46
+  - first:
+      213: -1229710547848985379
+    second: Enemy_Sentinel_Sheet_47
+  - first:
+      213: -4106192938199834221
+    second: Enemy_Sentinel_Sheet_48
+  - first:
+      213: -4009003113904215653
+    second: Enemy_Sentinel_Sheet_49
+  - first:
+      213: 3171382660915303450
+    second: Enemy_Sentinel_Sheet_50
+  - first:
+      213: 5578508616606339896
+    second: Enemy_Sentinel_Sheet_51
+  - first:
+      213: -1396625876286847643
+    second: Enemy_Sentinel_Sheet_52
+  - first:
+      213: -125494155419085586
+    second: Enemy_Sentinel_Sheet_53
+  - first:
+      213: -3733095885681982433
+    second: Enemy_Sentinel_Sheet_54
+  - first:
+      213: 2831212261170998599
+    second: Enemy_Sentinel_Sheet_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_00_N_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d8b2364abb10425983592f2ebb0f879
+      internalID: 769267911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_01_N_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2951b00775c2b4c5b8950977c1b8acf2
+      internalID: -1635030794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_02_N_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2d6a74f7fef46fba76b11beb61bc8c
+      internalID: -2137653992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_03_N_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 849bb5afd802b4466ba4a480df2c5107
+      internalID: 918485654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_04_N_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2e01d870bc3347fcbaa38e05a1acf90
+      internalID: -1615609723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_05_N_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30991c5aa792d4fce856424208ad7aae
+      internalID: 971364043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_06_N_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1344
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c199b2c543ff4e08b8cee6e4a284e95
+      internalID: 875224537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_07_NO_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9993119d0c1b0494a8f23c7afc8bdadf
+      internalID: -1865395200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_08_NO_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba6730edb1f2444cbd1070a95dc8c16
+      internalID: 1139844099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_09_NO_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c5d9c81bc634b59994753107a1d946
+      internalID: -1904139193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_10_NO_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7e0d43e828443bf83b87e3161c9303
+      internalID: 814942551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_11_NO_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88ccf679f04f44ac9a47863d29ba8d9
+      internalID: -896407593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_12_NO_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db4ba90c3d1d42b48bdbf413937505a
+      internalID: -584063716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_13_NO_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 239ab9071908b4b58a16866f7344b5e9
+      internalID: 1812125372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_14_O_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e989e761c1424024b900d21f78e9386
+      internalID: -150725804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_15_O_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c4aa0cdfdbc5482a80f1a234bda75e3
+      internalID: -1111436770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_16_O_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21de1792e764149a38fd49030cd2b933
+      internalID: 1586079515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_17_O_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1de1cca4be9466bbead047d8cc399f
+      internalID: -17113475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_18_O_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8c68df8ba59484c91940d607819e83
+      internalID: 1454270359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_19_O_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5496f63b493114eb488535dafce32a70
+      internalID: 1045744606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_20_O_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 960
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304551b8b396c4fda9c62b32a46974eb
+      internalID: -576383308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_21_SO_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ba07c0f8743c4effab331e0af279f22
+      internalID: -1299954473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_22_SO_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005f06be968674bc297c1c9d77347731
+      internalID: -1180873364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_23_SO_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e84fa7b799154d1198424d877fb8640
+      internalID: -1689276358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_24_SO_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73219ad91bce40059e9f98673acc222
+      internalID: -1355875261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_25_SO_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b01892af852541c29a73bf5f1dd98d5
+      internalID: 805902394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_26_SO_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc3839ca9ead4904a772b695be78ada
+      internalID: -1993444995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_27_SO_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace9dba26dd6e45ddbd1ccdb2e1eeb11
+      internalID: 1586996103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_28_S_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98dce3e9397bd44cc8b08b4e0e19b859
+      internalID: 1038298202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_29_S_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f510a62ecd914d6dac0d989ea32f96c
+      internalID: 2051119912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_30_S_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79764c93b300e4749ac8422ef000c761
+      internalID: 1939549354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_31_S_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c4a122e43504d168477a9a5695ba4d
+      internalID: -2020825584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_32_S_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f77fc3bd8a80c4fb2ad3759945718f1b
+      internalID: 1585750349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_33_S_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecba7355578d64c01a335a43ae8b28ee
+      internalID: -1731068252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_34_S_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 576
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 500843e54e4294ebb865d8662d4d6f8f
+      internalID: -1563616208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_35_SE_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f304bdc254cd40ffa7b599b134798ef
+      internalID: -245479200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_36_SE_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 235b739df44f442afb8b6e86bde507d7
+      internalID: 1667903997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_37_SE_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6edf4a26d6748b9a6b37fcbfd39c29
+      internalID: -1820316638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_38_SE_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f41589a317064808816bc27c7f6b7ef
+      internalID: -538643801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_39_SE_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9584c2fba52ea437db26515ddb0d04b6
+      internalID: 1455091371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_40_SE_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a442be7a02864c2d86a73a98e952817
+      internalID: -626740051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_41_SE_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6b3af4e77a254395ad042a83f153c7a
+      internalID: 2098510090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_42_E_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd52023be02a4ed6ba3cd83ac17d454
+      internalID: 509883524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_43_E_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d74ce133078e434b8580f3d322fea0b
+      internalID: -180649361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_44_E_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424842f0e8c1342209c599193dd47acb
+      internalID: -2132080439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_45_E_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f60879bbb2da4431b1e9be479157700
+      internalID: 1510389732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_46_E_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d64daf0a7434ccebc347cc4c50966d
+      internalID: -1840952253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_47_E_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cce6dc1ae8f9e43b8beeb0c5b919c53a
+      internalID: -986920335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_48_E_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcca7c4967f3940bf8a2539699ebcf4f
+      internalID: 98489471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_49_NE_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7b2193cf11d4a5b829b99ab828e83a
+      internalID: 657823729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_50_NE_paso1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f007e3f2fb054470bb9a570094907a94
+      internalID: -1525941822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_51_NE_paso2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99b0b6e25da994174b06e3fa0981cf19
+      internalID: -1922010620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_52_NE_paso3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6011b8d54741a4b579b00ce631dbc27b
+      internalID: -1334175310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_53_NE_paso4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc970dd968c10453eaea3e10c51362a1
+      internalID: -1351950589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_54_NE_paso5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3270337be87044e7aa3c5d19eeda4294
+      internalID: 1572365309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Sentinel_Sheet_55_NE_paso6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43cfde660972b40c2b5ee315831beffa
+      internalID: 1229714726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d4627d7b78da47f994610ce8847355e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_Sentinel_Sheet_00_N_quieto: 769267911
+      Enemy_Sentinel_Sheet_01_N_paso1: -1635030794
+      Enemy_Sentinel_Sheet_02_N_paso2: -2137653992
+      Enemy_Sentinel_Sheet_03_N_paso3: 918485654
+      Enemy_Sentinel_Sheet_04_N_paso4: -1615609723
+      Enemy_Sentinel_Sheet_05_N_paso5: 971364043
+      Enemy_Sentinel_Sheet_06_N_paso6: 875224537
+      Enemy_Sentinel_Sheet_07_NO_quieto: -1865395200
+      Enemy_Sentinel_Sheet_08_NO_paso1: 1139844099
+      Enemy_Sentinel_Sheet_09_NO_paso2: -1904139193
+      Enemy_Sentinel_Sheet_10_NO_paso3: 814942551
+      Enemy_Sentinel_Sheet_11_NO_paso4: -896407593
+      Enemy_Sentinel_Sheet_12_NO_paso5: -584063716
+      Enemy_Sentinel_Sheet_13_NO_paso6: 1812125372
+      Enemy_Sentinel_Sheet_14_O_quieto: -150725804
+      Enemy_Sentinel_Sheet_15_O_paso1: -1111436770
+      Enemy_Sentinel_Sheet_16_O_paso2: 1586079515
+      Enemy_Sentinel_Sheet_17_O_paso3: -17113475
+      Enemy_Sentinel_Sheet_18_O_paso4: 1454270359
+      Enemy_Sentinel_Sheet_19_O_paso5: 1045744606
+      Enemy_Sentinel_Sheet_20_O_paso6: -576383308
+      Enemy_Sentinel_Sheet_21_SO_quieto: -1299954473
+      Enemy_Sentinel_Sheet_22_SO_paso1: -1180873364
+      Enemy_Sentinel_Sheet_23_SO_paso2: -1689276358
+      Enemy_Sentinel_Sheet_24_SO_paso3: -1355875261
+      Enemy_Sentinel_Sheet_25_SO_paso4: 805902394
+      Enemy_Sentinel_Sheet_26_SO_paso5: -1993444995
+      Enemy_Sentinel_Sheet_27_SO_paso6: 1586996103
+      Enemy_Sentinel_Sheet_28_S_quieto: 1038298202
+      Enemy_Sentinel_Sheet_29_S_paso1: 2051119912
+      Enemy_Sentinel_Sheet_30_S_paso2: 1939549354
+      Enemy_Sentinel_Sheet_31_S_paso3: -2020825584
+      Enemy_Sentinel_Sheet_32_S_paso4: 1585750349
+      Enemy_Sentinel_Sheet_33_S_paso5: -1731068252
+      Enemy_Sentinel_Sheet_34_S_paso6: -1563616208
+      Enemy_Sentinel_Sheet_35_SE_quieto: -245479200
+      Enemy_Sentinel_Sheet_36_SE_paso1: 1667903997
+      Enemy_Sentinel_Sheet_37_SE_paso2: -1820316638
+      Enemy_Sentinel_Sheet_38_SE_paso3: -538643801
+      Enemy_Sentinel_Sheet_39_SE_paso4: 1455091371
+      Enemy_Sentinel_Sheet_40_SE_paso5: -626740051
+      Enemy_Sentinel_Sheet_41_SE_paso6: 2098510090
+      Enemy_Sentinel_Sheet_42_E_quieto: 509883524
+      Enemy_Sentinel_Sheet_43_E_paso1: -180649361
+      Enemy_Sentinel_Sheet_44_E_paso2: -2132080439
+      Enemy_Sentinel_Sheet_45_E_paso3: 1510389732
+      Enemy_Sentinel_Sheet_46_E_paso4: -1840952253
+      Enemy_Sentinel_Sheet_47_E_paso5: -986920335
+      Enemy_Sentinel_Sheet_48_E_paso6: 98489471
+      Enemy_Sentinel_Sheet_49_NE_quieto: 657823729
+      Enemy_Sentinel_Sheet_50_NE_paso1: -1525941822
+      Enemy_Sentinel_Sheet_51_NE_paso2: -1922010620
+      Enemy_Sentinel_Sheet_52_NE_paso3: -1334175310
+      Enemy_Sentinel_Sheet_53_NE_paso4: -1351950589
+      Enemy_Sentinel_Sheet_54_NE_paso5: 1572365309
+      Enemy_Sentinel_Sheet_55_NE_paso6: 1229714726
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

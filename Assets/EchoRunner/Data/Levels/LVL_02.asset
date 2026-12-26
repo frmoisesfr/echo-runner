@@ -16,7 +16,7 @@ MonoBehaviour:
   sector: "Sector 1 \xB7 Penumbra"
   hint: Algo escucha. Inclina el joystick a medias para ir en sigilo.
   hintKeyboard: "Algo escucha. Mant\xE9n MAY\xDAS para ir en sigilo."
-  waveColor: {r: 0.3, g: 0.92, b: 1, a: 1}
+  waveColor: {r: 0.16, g: 0.84, b: 1, a: 1}
   prefab: {fileID: 1229910888472356478, guid: ca61e4765e72d4af49ac256292f9a2da, type: 3}
   progress: 0.09090909
   parPulses: 4

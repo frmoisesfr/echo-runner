@@ -19,7 +19,7 @@ namespace EchoRunner
 
         void OnEnable() { GameEvents.ThreatChanged += OnThreat; GameEvents.PlayerHit += OnHit; }
         void OnDisable() { GameEvents.ThreatChanged -= OnThreat; GameEvents.PlayerHit -= OnHit; }
-        void OnThreat(ThreatLevel t) => dangerTarget = t == ThreatLevel.Chase ? 1f : t == ThreatLevel.Alert ? .3f : 0f;
+        void OnThreat(ThreatLevel t) => dangerTarget = t == ThreatLevel.Chase ? 1f : t == ThreatLevel.Alert ? .12f : 0f;
         void OnHit(Vector2 _) { hurt = 1f; Shake(.35f, .45f); Flash(new Color(1f, .2f, .3f, .4f), .4f); HapticService.Heavy(); }
 
         static void SetAlpha(Graphic g, float a) { var c = g.color; c.a = a; g.color = c; g.enabled = a > .002f; }
@@ -40,7 +40,7 @@ namespace EchoRunner
             if (lens) lens.intensity.value = -.22f * wave - .15f * hurt;
             if (chroma) chroma.intensity.value = Mathf.Clamp01(chromaBase + .55f * pulse + .8f * hurt + .18f * dangerLevel);
             if (vignette) vignette.intensity.value = vignetteBase + .08f * dangerLevel;
-            float beat = .7f + .3f * Mathf.Pow(Mathf.Abs(Mathf.Sin(Time.unscaledTime * Mathf.PI / .75f)), 2f); SetAlpha(danger, dangerLevel * .42f * beat + hurt * .35f);
+            float beat = .7f + .3f * Mathf.Pow(Mathf.Abs(Mathf.Sin(Time.unscaledTime * Mathf.PI / .75f)), 2f); SetAlpha(danger, dangerLevel * .24f * beat + hurt * .35f);
         }
     }
 }
