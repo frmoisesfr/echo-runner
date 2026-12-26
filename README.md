@@ -20,5 +20,8 @@ python3 -m http.server 8080 --directory Builds/WebGL
 
 Después abre http://localhost:8080.
 
+## Clasificación
+Hay una tabla global y una por nivel, con temporadas semanales y ligas de oro, plata y bronce. Se entra de forma anónima, sin registro: el juego envía a Unity el apodo elegido y los datos de cada partida de campaña. Al borrar los datos del navegador se pierde esa identidad.
+
 ## Créditos
 Tipografía Exo 2, licencia SIL Open Font License (`Assets/EchoRunner/Fonts/Exo2-OFL.txt`).

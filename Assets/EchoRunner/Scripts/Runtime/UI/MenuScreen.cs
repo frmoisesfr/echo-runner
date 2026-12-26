@@ -6,13 +6,13 @@ namespace EchoRunner
 {
     public class MenuScreen : UIScreen
     {
-        [SerializeField] UIManager ui; [SerializeField] Button play, levels, abyss, lab, settings, achievements; [SerializeField] TMP_Text playLabel, rankName, rankInfo, abyssInfo; [SerializeField] Image rankFill;
+        [SerializeField] UIManager ui; [SerializeField] Button play, levels, abyss, lab, settings, achievements, ranking; [SerializeField] TMP_Text playLabel, rankName, rankInfo, abyssInfo; [SerializeField] Image rankFill;
 
         void Awake()
         {
             play.onClick.AddListener(() => GameManager.Instance.PlayLevel(ProgressService.NextLevel(LevelManager.Instance.Catalog.Count))); levels.onClick.AddListener(() => ui.Show(ScreenId.Levels));
             abyss.onClick.AddListener(() => GameManager.Instance.PlayAbyss()); lab.onClick.AddListener(() => GameManager.Instance.PlayLab());
-            settings.onClick.AddListener(() => ui.ShowOverlay(ScreenId.Settings)); achievements.onClick.AddListener(() => ui.ShowOverlay(ScreenId.Achievements));
+            settings.onClick.AddListener(() => ui.ShowOverlay(ScreenId.Settings)); achievements.onClick.AddListener(() => ui.ShowOverlay(ScreenId.Achievements)); ranking.onClick.AddListener(() => ui.ShowOverlay(ScreenId.Ranking));
         }
 
         protected override void OnShow()

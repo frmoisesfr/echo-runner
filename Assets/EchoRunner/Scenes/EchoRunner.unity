@@ -462,6 +462,7 @@ MonoBehaviour:
   - {fileID: 586883486712047511}
   - {fileID: 802520005634805481}
   - {fileID: 8350092497691601741}
+  - {fileID: 7311400955512840102}
   intro: {fileID: 7257985030140977822}
   labPanel: {fileID: 1340284874347351856}
 --- !u!114 &819588619
@@ -956,6 +957,7 @@ RectTransform:
   - {fileID: 1340284874347351857}
   - {fileID: 802520005634805482}
   - {fileID: 8350092497691601740}
+  - {fileID: 7311400955512840101}
   - {fileID: 7469155142198498502}
   - {fileID: 3997076247864416189}
   m_Father: {fileID: 819588617}
@@ -2634,6 +2636,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1699166078}
     m_Modifications:
+    - target: {fileID: 9077211807313069614, guid: 767d2e377c0494ab690bc1805897038a, type: 3}
+      propertyPath: ui
+      value: 
+      objectReference: {fileID: 819588618}
     - target: {fileID: 372568341721892199, guid: 767d2e377c0494ab690bc1805897038a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3907,6 +3913,123 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6bd0572a8e4648dbbfd4991a69b7314, type: 3}
   m_Name: 
   m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.AchievementsScreen
+--- !u!1001 &7311400955512840100
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1699166078}
+    m_Modifications:
+    - target: {fileID: 5631284975334832326, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_Name
+      value: Pantalla_Clasificacion
+      objectReference: {fileID: 0}
+    - target: {fileID: 1220860212010852297, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: ui
+      value: 
+      objectReference: {fileID: 819588618}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+--- !u!224 &7311400955512840101 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 3653812145017934011, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+  m_PrefabInstance: {fileID: 7311400955512840100}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7311400955512840102 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1220860212010852297, guid: 449f7dd057bcf478ca290b22ad10b195, type: 3}
+  m_PrefabInstance: {fileID: 7311400955512840100}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fc24c15ea2d4f1188e150c9fa91501, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoRunner.Runtime::EchoRunner.RankingScreen
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

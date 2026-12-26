@@ -13,8 +13,8 @@ namespace EchoRunner.Tests
     {
         readonly List<Vector2> path = new();
 
-        [UnitySetUp] public IEnumerator Setup() { ProgressService.UseSlot(".Pruebas"); ProgressService.ResetAll(); yield return SceneManager.LoadSceneAsync("EchoRunner"); yield return new WaitForSecondsRealtime(1f); Application.runInBackground = true; }
-        [TearDown] public void TearDown() { Time.timeScale = 1f; ProgressService.ResetAll(); ProgressService.UseSlot(""); }
+        [UnitySetUp] public IEnumerator Setup() { ProgressService.UseSlot(".Pruebas"); RankingService.Enabled = false; ProgressService.ResetAll(); yield return SceneManager.LoadSceneAsync("EchoRunner"); yield return new WaitForSecondsRealtime(1f); Application.runInBackground = true; }
+        [TearDown] public void TearDown() { Time.timeScale = 1f; ProgressService.ResetAll(); ProgressService.UseSlot(""); RankingService.Enabled = true; }
 
         IEnumerator Load(int index)
         {

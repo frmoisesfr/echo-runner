@@ -69,6 +69,7 @@ namespace EchoRunner
         IEnumerator BeginRoutine()
         {
             busy = true; SetState(GameState.Loading); AudioManager.Play(Sfx.Transition); yield return transition.Close(new Vector2(.5f, .5f)); Time.timeScale = 1f;
+            if (Mode == GameMode.Campaign) RankingService.BeginRun(LevelIndex);
             ui.HideAll(true); FxDirector.ResetAll(); SetThreat(ThreatLevel.Calm); GameEvents.HintRequested?.Invoke(null);
             pulses = detections = 0; time = 0f; ShardsTaken = 0;
 
@@ -159,6 +160,7 @@ namespace EchoRunner
             if (Mode == GameMode.Campaign)
             {
                 float best = ProgressService.BestTime(LevelIndex); r.newRecord = best > 0f && time < best; r.hasNext = LevelIndex + 1 < lm.Catalog.Count; ProgressService.RecordLevel(LevelIndex, r.stars, time);
+                RankingService.FinishRun(LevelIndex, pulses, detections, time);
             }
             else { r.hasNext = true; r.newRecord = Depth > ProgressService.Data.abyssBest; ProgressService.Data.abyssBest = Mathf.Max(Depth, ProgressService.Data.abyssBest); if (Depth >= 5) ProgressService.Unlock(AchievementId.IntoTheAbyss); }
             ProgressService.AddXp(r.xp); ProgressService.Unlock(AchievementId.FirstEcho);

@@ -43,3 +43,16 @@ Cada canal es una capa: R = línea de neón, G = relleno, B = detalle, A = silue
 - **Paneles:** `Contenido` tiene `Columna_A` y `Columna_B`: apiladas en vertical y lado a lado en horizontal.
 - **Móvil tumbado:** `AdaptiveCanvas` pasa a una referencia más pequeña (`compact`) para que todo se vea grande. Diseña los paneles horizontales con un máximo de 700 de alto.
 - **Nitidez:** el juego usa la resolución nativa. `ResolutionGovernor` solo baja la del laberinto si el dispositivo no mantiene la fluidez; la interfaz no pierde detalle.
+
+## Clasificación
+Usa Unity Leaderboards, acceso anónimo y Cloud Code, en el proyecto de Unity Cloud vinculado (entorno `production`).
+
+- **Puntos por partida (máximo teórico 10.000):** memoria hasta 4.000 (menos pulsos), sigilo hasta 3.500 (se divide entre 1 + detecciones) y tiempo hasta 2.500. La tabla global suma la mejor partida de la semana en cada nivel.
+- **Ligas:** por nivel, plata desde 5.500 y oro desde 7.500; en la global, plata desde 45.000 y oro desde 80.000.
+- **Temporada:** se reinicia los lunes a las 00:00 UTC y guarda un archivo de la anterior.
+- **Servidor (`Online/EchoRanking/Cloud`):** el juego envía pulsos, detecciones y tiempo, nunca puntos. `Ranking.cs` valida, calcula y escribe. `EchoRankingAcceso.ac` impide que un jugador escriba en las tablas por su cuenta. El servidor no puede comprobar cuántos pulsos se usaron de verdad: descarta partidas imposibles, no todas las falsas.
+- **Cliente:** `Scripts/Runtime/Online/RankingService.cs`. Sin conexión, el juego sigue igual y la partida no puntúa.
+
+Al cambiar un laberinto, su par o la velocidad del jugador, actualiza `RankingRules.cs`: la prueba `ElServidorConoceLosNivelesActuales` avisa si no coincide. Los cambios en `Online` solo llegan a los jugadores tras desplegarlos desde *Services > Deployment*. Para volver a desplegar una tabla (`Online/Tablas/*.lb`), pon antes en `Start` el próximo lunes, porque el servicio no admite fechas pasadas.
+
+Jugar en el editor también puntúa en las tablas reales. Para vaciar una: *Services > Deployment*, botón derecho sobre ella y *Reset Leaderboard*.
