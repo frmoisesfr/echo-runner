@@ -36,10 +36,12 @@ El menú **Echo Runner** permite regenerar niveles, validarlos y encender o apag
 Cada canal es una capa: R = línea de neón, G = relleno, B = detalle, A = silueta. En el SpriteRenderer, el color tiñe y el **alfa es brillo propio**: 0 significa invisible hasta que lo toca una onda.
 
 ## Estética: sala industrial
-- **Explorador y criaturas:** hojas `*_Sheet` de `Art/Sprites/Characters`, con 8 direcciones (filas) y 7 columnas: quieto y 6 pasos. El componente `DirectionalSprite` elige la imagen según hacia dónde mira el personaje. Para cambiar un personaje basta con sustituir su hoja respetando esa cuadrícula.
+- **Explorador y criaturas:** modelos 3D hechos en Blender (`Arte3D/`, en la raíz del proyecto) y dibujados en hojas `*_Sheet` de `Art/Sprites/Characters`: 8 direcciones (filas) y 9 columnas, quieto y 8 pasos, en celdas de 224 px dentro de una textura de 2048 (alineadas abajo a la izquierda). El componente `DirectionalSprite` elige la imagen según hacia dónde mira el personaje.
+- **Hojas de criaturas y objetos:** el canal rojo guarda contraluz, grietas y luces; el verde, el volumen. El shader del eco los colorea.
+- **Paredes y suelo:** `T_Walls` y `T_Floor` salen de `Arte3D/tex.py` y `Arte3D/tiles3.py`. El canal azul guarda el óxido y la pintura; su color es `_DetailColor` en los materiales `M_Echo_*`.
 - **Ojos de las criaturas:** cian en calma, ámbar cuando han oído algo y rojo en persecución. Se editan en `EnemyVisual`.
 - **Onda del explorador:** objeto `Onda_Sonora` del prefab `Player` (`PulseWaveform`). Los anillos que siguen al frente están en `Shaders/Include/EchoWave.hlsl`.
-- **Escena del menú:** objeto `Escena` de `Pantalla_Menu`. `MenuScene` mueve las capas y `SonarGraphic` dibuja los anillos y la forma de onda. En vertical, la escena se ajusta sola al alto libre.
+- **Escena del menú:** objeto `Escena` de `Pantalla_Menu`. Capas: sala, criatura, niebla, ondas y explorador. `MenuScene` las anima y `SonarGraphic` dibuja las ondas con la misma perspectiva de la sala. En vertical, la escena se ajusta sola al alto libre.
 
 ## Pruebas
 `Window > General > Test Runner`. EditMode comprueba que los laberintos tienen solución y que la dificultad no baja. PlayMode juega los 12 niveles con un robot, sin enemigos ni púas. `InformeDeEquilibrio` se lanza a mano y mide el juego con enemigos.

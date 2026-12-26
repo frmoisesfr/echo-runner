@@ -41,15 +41,15 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _AfterglowIntensity: 1.15
+    - _AfterglowIntensity: 1.1
     - _FrontIntensity: 1.5
     - _SelfGlow: 1
-    - _WaveTint: 0.92
+    - _WaveTint: 0.78
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
-    - _DetailColor: {r: 0.18, g: 0.26, b: 0.32, a: 1}
-    - _EdgeColor: {r: 1.6, g: 1.7, b: 1.75, a: 1}
-    - _FillColor: {r: 0.17, g: 0.27, b: 0.36, a: 1}
+    - _DetailColor: {r: 0.62, g: 0.24, b: 0.05, a: 1}
+    - _EdgeColor: {r: 1.5, g: 1.65, b: 1.7, a: 1}
+    - _FillColor: {r: 0.155, g: 0.285, b: 0.385, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &3057368895876359814

@@ -216,7 +216,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 110
+  spritePixelsToUnits: 128.3333
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -242,9 +242,9 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 2
-    compressionQuality: 50
-    crunchedCompression: 0
+    textureCompression: 1
+    compressionQuality: 88
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -297,9 +297,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1344
-        width: 192
-        height: 192
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -308,7 +308,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cacb0ac62e78b4c6cae7518345bd08b3
+      spriteID: b451fe9a8339f408ea4c7cb00cb82dba
       internalID: 1057435446
       vertices: []
       indices: 
@@ -318,10 +318,10 @@ TextureImporter:
       name: Enemy_Stalker_Sheet_01_N_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 1344
-        width: 192
-        height: 192
+        x: 224
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -330,7 +330,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fa7b4278a1f9b4f91848496d54071f03
+      spriteID: 7abf882bb432d47feac282112d5861b0
       internalID: -489914479
       vertices: []
       indices: 
@@ -340,10 +340,10 @@ TextureImporter:
       name: Enemy_Stalker_Sheet_02_N_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 1344
-        width: 192
-        height: 192
+        x: 448
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -352,7 +352,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8a04c9d3742d6440fafb74b6535f3735
+      spriteID: 1db6cf0290e5443e681d1428978db007
       internalID: 1604722569
       vertices: []
       indices: 
@@ -362,10 +362,10 @@ TextureImporter:
       name: Enemy_Stalker_Sheet_03_N_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 1344
-        width: 192
-        height: 192
+        x: 672
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -374,7 +374,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: df253843d02d14ca19df423d4cdcf716
+      spriteID: e008dba0b8b3547c6949f5cc0ba8a65f
       internalID: -758312811
       vertices: []
       indices: 
@@ -384,10 +384,10 @@ TextureImporter:
       name: Enemy_Stalker_Sheet_04_N_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 1344
-        width: 192
-        height: 192
+        x: 896
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -396,7 +396,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e445b6079ce5740c69f4d908b325b0b1
+      spriteID: 43c3b168215014b7495da8b94f11cb6b
       internalID: 83488602
       vertices: []
       indices: 
@@ -406,10 +406,10 @@ TextureImporter:
       name: Enemy_Stalker_Sheet_05_N_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 1344
-        width: 192
-        height: 192
+        x: 1120
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -418,7 +418,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c22f039c7bffc439ebd3a25728913a83
+      spriteID: 92f9877d853f74fe3b4e111f0bfef081
       internalID: -711722625
       vertices: []
       indices: 
@@ -428,10 +428,10 @@ TextureImporter:
       name: Enemy_Stalker_Sheet_06_N_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 1344
-        width: 192
-        height: 192
+        x: 1344
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -440,20 +440,64 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9477b5f1f3df44308077a0d743c23ea
+      spriteID: e5f8609227f2f4666888f7502bcc3a18
       internalID: -2136156216
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_07_NO_quieto
+      name: Enemy_Stalker_Sheet_07_N_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b8390371693f4e12a74b2a9b5a3cec3
+      internalID: 1794194620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_08_N_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32636dff9700749cf88d0bd2493c2fcd
+      internalID: -869194639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_09_NO_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 1152
-        width: 192
-        height: 192
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -462,20 +506,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8e67f51aa842c4e3cb67fc3a7593f6f0
-      internalID: 1535139065
+      spriteID: 12da03a12fe694e67b8a753822381de0
+      internalID: 1173206897
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_08_NO_paso1
+      name: Enemy_Stalker_Sheet_10_NO_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 1152
-        width: 192
-        height: 192
+        x: 224
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -484,20 +528,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a1086d8d312a64dad82a5d5f2a48d027
-      internalID: 1863865314
+      spriteID: bb85ecb6fed1244a3b2e380bd2089099
+      internalID: 1078916267
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_09_NO_paso2
+      name: Enemy_Stalker_Sheet_11_NO_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 1152
-        width: 192
-        height: 192
+        x: 448
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -506,20 +550,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 84c1d48a067c24e4db7928e2a2ca589c
-      internalID: -943803333
+      spriteID: 43e096e5a694142629dfe5620da32238
+      internalID: 1852916862
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_10_NO_paso3
+      name: Enemy_Stalker_Sheet_12_NO_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 1152
-        width: 192
-        height: 192
+        x: 672
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -528,20 +572,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: de65b459a92464d7d95c919c7cf107e5
-      internalID: -1319906267
+      spriteID: af584d279b1dd4b8ab83568287d5230e
+      internalID: -2081124899
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_11_NO_paso4
+      name: Enemy_Stalker_Sheet_13_NO_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 1152
-        width: 192
-        height: 192
+        x: 896
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -550,20 +594,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a557a3b98851c44238b5cab595e50932
-      internalID: -290427836
+      spriteID: 238d3cf25e7f74bb5bd7796570ad1ed3
+      internalID: 493491263
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_12_NO_paso5
+      name: Enemy_Stalker_Sheet_14_NO_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 1152
-        width: 192
-        height: 192
+        x: 1120
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -572,20 +616,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f9e2d3d225cf14f77b8c0a0e6c0c4b3d
-      internalID: 319191668
+      spriteID: 6f7a490b85c8444ad8255c048597e4ef
+      internalID: 748231355
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_13_NO_paso6
+      name: Enemy_Stalker_Sheet_15_NO_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 1152
-        width: 192
-        height: 192
+        x: 1344
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -594,20 +638,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5809da810afd643509186cbb41934209
-      internalID: 345501901
+      spriteID: 612949515cbe74765b5c90b2569ec2d6
+      internalID: -1871763710
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_14_O_quieto
+      name: Enemy_Stalker_Sheet_16_NO_paso7
       rect:
         serializedVersion: 2
-        x: 0
-        y: 960
-        width: 192
-        height: 192
+        x: 1568
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -616,20 +660,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8adb21ecf2c3442d68f6e63baeb71927
-      internalID: -1676445133
+      spriteID: a554f7a30bdd6476092ff6c51aab2faf
+      internalID: 449335640
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_15_O_paso1
+      name: Enemy_Stalker_Sheet_17_NO_paso8
       rect:
         serializedVersion: 2
-        x: 192
-        y: 960
-        width: 192
-        height: 192
+        x: 1792
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -638,130 +682,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6cfe3e7e044a44d06ae679614a8e1406
-      internalID: 1925533876
+      spriteID: 5ab19119ac06b4a4391b739fdf5b6c8d
+      internalID: -1399888201
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_16_O_paso2
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 064ea1dd79b0c41dbb7c02ee4e764db4
-      internalID: 1572423060
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_17_O_paso3
-      rect:
-        serializedVersion: 2
-        x: 576
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6726f8137e3c64aadadc6d8295b02231
-      internalID: 264804881
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_18_O_paso4
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 59339043ffafa426986cab3c8b2acef3
-      internalID: 110747435
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_19_O_paso5
-      rect:
-        serializedVersion: 2
-        x: 960
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 34ab06dec223140e99d5a22a835ee4f9
-      internalID: 1174670438
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_20_O_paso6
-      rect:
-        serializedVersion: 2
-        x: 1152
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 96ac6e45fd45f42b7be726ac36ee10da
-      internalID: 2004595026
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_21_SO_quieto
+      name: Enemy_Stalker_Sheet_18_O_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 768
-        width: 192
-        height: 192
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -770,20 +704,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 407eeb237bf7b4ff697e1debd5f20a18
-      internalID: 1566908192
+      spriteID: d201f4ad4ec824ff19e2380e35a432b3
+      internalID: -992176843
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_22_SO_paso1
+      name: Enemy_Stalker_Sheet_19_O_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 768
-        width: 192
-        height: 192
+        x: 224
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -792,20 +726,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7d94779cccb004b519dfe40cfb5b2dec
-      internalID: -249293859
+      spriteID: e0b6e25a68cd9412dbd10119fb839c4b
+      internalID: 807942202
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_23_SO_paso2
+      name: Enemy_Stalker_Sheet_20_O_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 768
-        width: 192
-        height: 192
+        x: 448
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -814,20 +748,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fd0217e1057d04d3ba4fa7444b12cc74
-      internalID: 673450920
+      spriteID: 6e4605299d1934d8299f1629648a3206
+      internalID: -1925760045
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_24_SO_paso3
+      name: Enemy_Stalker_Sheet_21_O_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 768
-        width: 192
-        height: 192
+        x: 672
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -836,20 +770,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: da1a577a68a85451fa70cecf661b352f
-      internalID: -603591462
+      spriteID: a9db03dfbb5284c538eaf8c5a874a294
+      internalID: -549254008
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_25_SO_paso4
+      name: Enemy_Stalker_Sheet_22_O_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 768
-        width: 192
-        height: 192
+        x: 896
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -858,20 +792,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aafa777c102c94740b89f19c77ede7ab
-      internalID: 1331886844
+      spriteID: 7ab3f4e01f0d14be09770fb91b88a608
+      internalID: -1873103888
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_26_SO_paso5
+      name: Enemy_Stalker_Sheet_23_O_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 768
-        width: 192
-        height: 192
+        x: 1120
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -880,20 +814,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b11b67dd76a2c4d188793411c77be480
-      internalID: -1931563028
+      spriteID: f0a022daecdd8460db37ca5a4396f767
+      internalID: 1302774694
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_27_SO_paso6
+      name: Enemy_Stalker_Sheet_24_O_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 768
-        width: 192
-        height: 192
+        x: 1344
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -902,20 +836,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fd5a5f14ab9a14ef4a73724028d61641
-      internalID: -1529091905
+      spriteID: 03e6377cca3744f5287c36c4775ec908
+      internalID: 1190686108
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_28_S_quieto
+      name: Enemy_Stalker_Sheet_25_O_paso7
       rect:
         serializedVersion: 2
-        x: 0
-        y: 576
-        width: 192
-        height: 192
+        x: 1568
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -924,20 +858,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ce4704297b2464d4fb05908a5f51cbcd
-      internalID: 1669359301
+      spriteID: b89acefbe096c44e9a9f0371f875ac91
+      internalID: 368618103
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_29_S_paso1
+      name: Enemy_Stalker_Sheet_26_O_paso8
       rect:
         serializedVersion: 2
-        x: 192
-        y: 576
-        width: 192
-        height: 192
+        x: 1792
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -946,130 +880,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92964f32133f84e4ca7740e75146086f
-      internalID: 806359693
+      spriteID: c8646a6831e95459f8a26f019b171822
+      internalID: -492704751
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_30_S_paso2
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 7b3f44f2dca1248d6b3ae8f2e0f68d69
-      internalID: -1224858218
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_31_S_paso3
-      rect:
-        serializedVersion: 2
-        x: 576
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 7fa280cc05adc4bfd933d29ead0af97f
-      internalID: -493216704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_32_S_paso4
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 818fa6302ad3a44d6a81af2a653641cb
-      internalID: -1870867790
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_33_S_paso5
-      rect:
-        serializedVersion: 2
-        x: 960
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 74ac4b35a2b184b58b013b3d4ea8b5ef
-      internalID: -1067300891
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_34_S_paso6
-      rect:
-        serializedVersion: 2
-        x: 1152
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d7315864189fc401fb51a3d120c0511e
-      internalID: -956827495
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_35_SE_quieto
+      name: Enemy_Stalker_Sheet_27_SO_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 384
-        width: 192
-        height: 192
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1078,20 +902,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dac5bb74989394a82b13e0aa0b897ffc
-      internalID: -1986391174
+      spriteID: 42a63537d21b34900b9f1819aea508ae
+      internalID: 1233060967
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_36_SE_paso1
+      name: Enemy_Stalker_Sheet_28_SO_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 384
-        width: 192
-        height: 192
+        x: 224
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1100,20 +924,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c93c261f0c34d430a8e5c2e4557a6904
-      internalID: -1774562197
+      spriteID: 201ff7082288747df89c304209ee0a17
+      internalID: -1194220831
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_37_SE_paso2
+      name: Enemy_Stalker_Sheet_29_SO_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 384
-        width: 192
-        height: 192
+        x: 448
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1122,20 +946,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 34fae475adf82473eb7fbb2366889e13
-      internalID: 812928029
+      spriteID: 0f8f78b396421497283a39bee1d72e91
+      internalID: -1494429391
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_38_SE_paso3
+      name: Enemy_Stalker_Sheet_30_SO_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 384
-        width: 192
-        height: 192
+        x: 672
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1144,20 +968,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f75c44e4a85f44ce889056f4a40bd779
-      internalID: -2123575421
+      spriteID: f54d30a32475446f7ac3ed92da04f474
+      internalID: -688667797
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_39_SE_paso4
+      name: Enemy_Stalker_Sheet_31_SO_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 384
-        width: 192
-        height: 192
+        x: 896
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1166,20 +990,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d905c4f037bd6474680bc783dccd56e3
-      internalID: 751046137
+      spriteID: 650ec1e4501b146d5a25a724a55c6a38
+      internalID: 7778304
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_40_SE_paso5
+      name: Enemy_Stalker_Sheet_32_SO_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 384
-        width: 192
-        height: 192
+        x: 1120
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1188,20 +1012,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 07e66be7fb5004af8872d08b28a081ea
-      internalID: -134291891
+      spriteID: 0478d409b4c614fcc87b70b188fa4711
+      internalID: -106036284
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_41_SE_paso6
+      name: Enemy_Stalker_Sheet_33_SO_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 384
-        width: 192
-        height: 192
+        x: 1344
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1210,20 +1034,64 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9ad3568969e664767ad6665ecc82aeb6
-      internalID: -105394356
+      spriteID: e67102feff68445b0a67156a6cc4fb5b
+      internalID: -2079270235
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_42_E_quieto
+      name: Enemy_Stalker_Sheet_34_SO_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 896
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6829ff1909e45dbb1d2dd2fedc6b24
+      internalID: -1883664759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_35_SO_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 896
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23cb02cb2474d47498b108a848a3b08e
+      internalID: -1743147704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_36_S_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 192
-        width: 192
-        height: 192
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1232,20 +1100,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8d29c2eb271304b05a1ab10ef0c85ea5
-      internalID: 241658100
+      spriteID: 41a92303010c24ebfa10b101f0fa30f3
+      internalID: -1871160767
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_43_E_paso1
+      name: Enemy_Stalker_Sheet_37_S_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 192
-        width: 192
-        height: 192
+        x: 224
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1254,20 +1122,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2c61dfd4438224b0bb46389e5d3629d8
-      internalID: 297151644
+      spriteID: 0ddc0e0024ad94608b89330edf90dc9c
+      internalID: 632802530
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_44_E_paso2
+      name: Enemy_Stalker_Sheet_38_S_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 192
-        width: 192
-        height: 192
+        x: 448
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1276,20 +1144,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3fca719fb9e584d59a5e745cfa4f2935
-      internalID: 516738014
+      spriteID: 4741aac24cf754741aa3dfd765d5cca9
+      internalID: 626045798
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_45_E_paso3
+      name: Enemy_Stalker_Sheet_39_S_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 192
-        width: 192
-        height: 192
+        x: 672
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1298,20 +1166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 33d971f16e48d473eb5027ce02275b84
-      internalID: -870630777
+      spriteID: 4a072ad5978d94ea3b58f1643c14105c
+      internalID: 458601567
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_46_E_paso4
+      name: Enemy_Stalker_Sheet_40_S_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 192
-        width: 192
-        height: 192
+        x: 896
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1320,20 +1188,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7d58ed4c4706a4579b736baec544ac01
-      internalID: 1873805566
+      spriteID: 7273e90bd5a9d4ef994d61e290744985
+      internalID: -689089613
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_47_E_paso5
+      name: Enemy_Stalker_Sheet_41_S_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 192
-        width: 192
-        height: 192
+        x: 1120
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1342,20 +1210,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fc7744dabbd3f4801a886e12ca628827
-      internalID: -1130984823
+      spriteID: 4ae2fa1a714964c979d7bf432280c07d
+      internalID: 333247421
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_48_E_paso6
+      name: Enemy_Stalker_Sheet_42_S_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 192
-        width: 192
-        height: 192
+        x: 1344
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1364,20 +1232,460 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2f55bc0bbccc144df93d9af72b73b90c
-      internalID: 796947160
+      spriteID: c7a6d668e86f24ab8b6c377f316fc346
+      internalID: -1547196178
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_49_NE_quieto
+      name: Enemy_Stalker_Sheet_43_S_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 672
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea03874d0f4c45b48bceea2a56ca270
+      internalID: -1756234603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_44_S_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 672
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 868be1bdc76d04d0d8dc5e3524e7842c
+      internalID: -212112060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_45_SE_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3459493c1638246a6a1932df5dc29a40
+      internalID: -1222984570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_46_SE_paso1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418075492d83148edb6f68d40f828551
+      internalID: -733299579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_47_SE_paso2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee063757f5be344d5a5613c6dd653662
+      internalID: -986205681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_48_SE_paso3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d50f57381664fafbd9152c1289492f
+      internalID: 1928064316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_49_SE_paso4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ad1374e609e84c4a8d5a6e2b4904b73
+      internalID: -1682464974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_50_SE_paso5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f9cff394bf44f7b886fa343f8639cf
+      internalID: 1771069129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_51_SE_paso6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be02e29562d21430eac3ab4e7a921019
+      internalID: -512078744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_52_SE_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90bdb79db4d34f26a9e93baf8d5642d
+      internalID: 1026757086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_53_SE_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8641fa07804de4dcc839edb6f0cc1986
+      internalID: 1131340005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_54_E_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac9e452a1d5641eea9fadcb11a87203
+      internalID: -499147300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_55_E_paso1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f663633f564046f7a76bbad6583628a
+      internalID: 454985635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_56_E_paso2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cdfad95780eb4e1d81e9debc9a940b4
+      internalID: 2025704047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_57_E_paso3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3298f3ecd0c3f4df3aa49275ec61f540
+      internalID: -487425934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_58_E_paso4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bc7671ee2fc49d99b839cb943157de
+      internalID: -122969629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_59_E_paso5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7152c589957d48d78f44a420ce92d88
+      internalID: 773518828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_60_E_paso6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70a4f32cd814f4647b71f49f114585c3
+      internalID: -127403529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_61_E_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7fe62e03e2b403c965477cb98fd126
+      internalID: 214587821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_62_E_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897f55d576ea64bb2b702919321abc32
+      internalID: 852357271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_63_NE_quieto
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1386,20 +1694,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f6b9a83a997ce478cb83c4d358ce33d7
-      internalID: 1418682355
+      spriteID: f72ea3bd28be94d8980cfdce8e68d020
+      internalID: -629309945
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_50_NE_paso1
+      name: Enemy_Stalker_Sheet_64_NE_paso1
       rect:
         serializedVersion: 2
-        x: 192
+        x: 224
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1408,20 +1716,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f98d916e466a64ae3ab8ff8f5a90386b
-      internalID: 1167903021
+      spriteID: 2671c8757f7324243b3098c5eb0dc1ce
+      internalID: -211110168
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_51_NE_paso2
+      name: Enemy_Stalker_Sheet_65_NE_paso2
       rect:
         serializedVersion: 2
-        x: 384
+        x: 448
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1430,20 +1738,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd753201736534fcd89c918151c634b1
-      internalID: -1072375489
+      spriteID: 93f27f7b903dc418891c933a34053d6b
+      internalID: -71489766
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_52_NE_paso3
+      name: Enemy_Stalker_Sheet_66_NE_paso3
       rect:
         serializedVersion: 2
-        x: 576
+        x: 672
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1452,20 +1760,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 159e5c0142e1b4c03af9e0637862b0b4
-      internalID: 2080156425
+      spriteID: 67d355f610b42476187d3382b73f3008
+      internalID: -1809054923
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_53_NE_paso4
+      name: Enemy_Stalker_Sheet_67_NE_paso4
       rect:
         serializedVersion: 2
-        x: 768
+        x: 896
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1474,20 +1782,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7b85c236513c6494c9c6b43f159c0450
-      internalID: 367677251
+      spriteID: 3eef1286ca302488f8cbbcc974a8d20f
+      internalID: -279345094
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_54_NE_paso5
+      name: Enemy_Stalker_Sheet_68_NE_paso5
       rect:
         serializedVersion: 2
-        x: 960
+        x: 1120
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1496,20 +1804,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f4ebb8a9fe29040709265c99bf70643c
-      internalID: -1099586809
+      spriteID: 088d929e80e28484088a68266762fa2e
+      internalID: -785759780
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Stalker_Sheet_55_NE_paso6
+      name: Enemy_Stalker_Sheet_69_NE_paso6
       rect:
         serializedVersion: 2
-        x: 1152
+        x: 1344
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1518,8 +1826,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3ac52f616b30844de8a7454bd0fb0528
-      internalID: -447097190
+      spriteID: 1ceb1f1e07111426fa81883f31588bdd
+      internalID: -1943384105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_70_NE_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 0
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc0c9379cd0e43d79ba21bae9e76077
+      internalID: 600669449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Stalker_Sheet_71_NE_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2505c3f0ae14ee29ae627605bdc9fc
+      internalID: 1012304160
       vertices: []
       indices: 
       edges: []
@@ -1545,55 +1897,71 @@ TextureImporter:
       Enemy_Stalker_Sheet_04_N_paso4: 83488602
       Enemy_Stalker_Sheet_05_N_paso5: -711722625
       Enemy_Stalker_Sheet_06_N_paso6: -2136156216
-      Enemy_Stalker_Sheet_07_NO_quieto: 1535139065
-      Enemy_Stalker_Sheet_08_NO_paso1: 1863865314
-      Enemy_Stalker_Sheet_09_NO_paso2: -943803333
-      Enemy_Stalker_Sheet_10_NO_paso3: -1319906267
-      Enemy_Stalker_Sheet_11_NO_paso4: -290427836
-      Enemy_Stalker_Sheet_12_NO_paso5: 319191668
-      Enemy_Stalker_Sheet_13_NO_paso6: 345501901
-      Enemy_Stalker_Sheet_14_O_quieto: -1676445133
-      Enemy_Stalker_Sheet_15_O_paso1: 1925533876
-      Enemy_Stalker_Sheet_16_O_paso2: 1572423060
-      Enemy_Stalker_Sheet_17_O_paso3: 264804881
-      Enemy_Stalker_Sheet_18_O_paso4: 110747435
-      Enemy_Stalker_Sheet_19_O_paso5: 1174670438
-      Enemy_Stalker_Sheet_20_O_paso6: 2004595026
-      Enemy_Stalker_Sheet_21_SO_quieto: 1566908192
-      Enemy_Stalker_Sheet_22_SO_paso1: -249293859
-      Enemy_Stalker_Sheet_23_SO_paso2: 673450920
-      Enemy_Stalker_Sheet_24_SO_paso3: -603591462
-      Enemy_Stalker_Sheet_25_SO_paso4: 1331886844
-      Enemy_Stalker_Sheet_26_SO_paso5: -1931563028
-      Enemy_Stalker_Sheet_27_SO_paso6: -1529091905
-      Enemy_Stalker_Sheet_28_S_quieto: 1669359301
-      Enemy_Stalker_Sheet_29_S_paso1: 806359693
-      Enemy_Stalker_Sheet_30_S_paso2: -1224858218
-      Enemy_Stalker_Sheet_31_S_paso3: -493216704
-      Enemy_Stalker_Sheet_32_S_paso4: -1870867790
-      Enemy_Stalker_Sheet_33_S_paso5: -1067300891
-      Enemy_Stalker_Sheet_34_S_paso6: -956827495
-      Enemy_Stalker_Sheet_35_SE_quieto: -1986391174
-      Enemy_Stalker_Sheet_36_SE_paso1: -1774562197
-      Enemy_Stalker_Sheet_37_SE_paso2: 812928029
-      Enemy_Stalker_Sheet_38_SE_paso3: -2123575421
-      Enemy_Stalker_Sheet_39_SE_paso4: 751046137
-      Enemy_Stalker_Sheet_40_SE_paso5: -134291891
-      Enemy_Stalker_Sheet_41_SE_paso6: -105394356
-      Enemy_Stalker_Sheet_42_E_quieto: 241658100
-      Enemy_Stalker_Sheet_43_E_paso1: 297151644
-      Enemy_Stalker_Sheet_44_E_paso2: 516738014
-      Enemy_Stalker_Sheet_45_E_paso3: -870630777
-      Enemy_Stalker_Sheet_46_E_paso4: 1873805566
-      Enemy_Stalker_Sheet_47_E_paso5: -1130984823
-      Enemy_Stalker_Sheet_48_E_paso6: 796947160
-      Enemy_Stalker_Sheet_49_NE_quieto: 1418682355
-      Enemy_Stalker_Sheet_50_NE_paso1: 1167903021
-      Enemy_Stalker_Sheet_51_NE_paso2: -1072375489
-      Enemy_Stalker_Sheet_52_NE_paso3: 2080156425
-      Enemy_Stalker_Sheet_53_NE_paso4: 367677251
-      Enemy_Stalker_Sheet_54_NE_paso5: -1099586809
-      Enemy_Stalker_Sheet_55_NE_paso6: -447097190
+      Enemy_Stalker_Sheet_07_N_paso7: 1794194620
+      Enemy_Stalker_Sheet_08_N_paso8: -869194639
+      Enemy_Stalker_Sheet_09_NO_quieto: 1173206897
+      Enemy_Stalker_Sheet_10_NO_paso1: 1078916267
+      Enemy_Stalker_Sheet_11_NO_paso2: 1852916862
+      Enemy_Stalker_Sheet_12_NO_paso3: -2081124899
+      Enemy_Stalker_Sheet_13_NO_paso4: 493491263
+      Enemy_Stalker_Sheet_14_NO_paso5: 748231355
+      Enemy_Stalker_Sheet_15_NO_paso6: -1871763710
+      Enemy_Stalker_Sheet_16_NO_paso7: 449335640
+      Enemy_Stalker_Sheet_17_NO_paso8: -1399888201
+      Enemy_Stalker_Sheet_18_O_quieto: -992176843
+      Enemy_Stalker_Sheet_19_O_paso1: 807942202
+      Enemy_Stalker_Sheet_20_O_paso2: -1925760045
+      Enemy_Stalker_Sheet_21_O_paso3: -549254008
+      Enemy_Stalker_Sheet_22_O_paso4: -1873103888
+      Enemy_Stalker_Sheet_23_O_paso5: 1302774694
+      Enemy_Stalker_Sheet_24_O_paso6: 1190686108
+      Enemy_Stalker_Sheet_25_O_paso7: 368618103
+      Enemy_Stalker_Sheet_26_O_paso8: -492704751
+      Enemy_Stalker_Sheet_27_SO_quieto: 1233060967
+      Enemy_Stalker_Sheet_28_SO_paso1: -1194220831
+      Enemy_Stalker_Sheet_29_SO_paso2: -1494429391
+      Enemy_Stalker_Sheet_30_SO_paso3: -688667797
+      Enemy_Stalker_Sheet_31_SO_paso4: 7778304
+      Enemy_Stalker_Sheet_32_SO_paso5: -106036284
+      Enemy_Stalker_Sheet_33_SO_paso6: -2079270235
+      Enemy_Stalker_Sheet_34_SO_paso7: -1883664759
+      Enemy_Stalker_Sheet_35_SO_paso8: -1743147704
+      Enemy_Stalker_Sheet_36_S_quieto: -1871160767
+      Enemy_Stalker_Sheet_37_S_paso1: 632802530
+      Enemy_Stalker_Sheet_38_S_paso2: 626045798
+      Enemy_Stalker_Sheet_39_S_paso3: 458601567
+      Enemy_Stalker_Sheet_40_S_paso4: -689089613
+      Enemy_Stalker_Sheet_41_S_paso5: 333247421
+      Enemy_Stalker_Sheet_42_S_paso6: -1547196178
+      Enemy_Stalker_Sheet_43_S_paso7: -1756234603
+      Enemy_Stalker_Sheet_44_S_paso8: -212112060
+      Enemy_Stalker_Sheet_45_SE_quieto: -1222984570
+      Enemy_Stalker_Sheet_46_SE_paso1: -733299579
+      Enemy_Stalker_Sheet_47_SE_paso2: -986205681
+      Enemy_Stalker_Sheet_48_SE_paso3: 1928064316
+      Enemy_Stalker_Sheet_49_SE_paso4: -1682464974
+      Enemy_Stalker_Sheet_50_SE_paso5: 1771069129
+      Enemy_Stalker_Sheet_51_SE_paso6: -512078744
+      Enemy_Stalker_Sheet_52_SE_paso7: 1026757086
+      Enemy_Stalker_Sheet_53_SE_paso8: 1131340005
+      Enemy_Stalker_Sheet_54_E_quieto: -499147300
+      Enemy_Stalker_Sheet_55_E_paso1: 454985635
+      Enemy_Stalker_Sheet_56_E_paso2: 2025704047
+      Enemy_Stalker_Sheet_57_E_paso3: -487425934
+      Enemy_Stalker_Sheet_58_E_paso4: -122969629
+      Enemy_Stalker_Sheet_59_E_paso5: 773518828
+      Enemy_Stalker_Sheet_60_E_paso6: -127403529
+      Enemy_Stalker_Sheet_61_E_paso7: 214587821
+      Enemy_Stalker_Sheet_62_E_paso8: 852357271
+      Enemy_Stalker_Sheet_63_NE_quieto: -629309945
+      Enemy_Stalker_Sheet_64_NE_paso1: -211110168
+      Enemy_Stalker_Sheet_65_NE_paso2: -71489766
+      Enemy_Stalker_Sheet_66_NE_paso3: -1809054923
+      Enemy_Stalker_Sheet_67_NE_paso4: -279345094
+      Enemy_Stalker_Sheet_68_NE_paso5: -785759780
+      Enemy_Stalker_Sheet_69_NE_paso6: -1943384105
+      Enemy_Stalker_Sheet_70_NE_paso7: 600669449
+      Enemy_Stalker_Sheet_71_NE_paso8: 1012304160
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

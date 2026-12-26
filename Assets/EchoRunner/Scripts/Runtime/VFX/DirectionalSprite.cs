@@ -2,13 +2,13 @@ using UnityEngine;
 
 namespace EchoRunner
 {
-    /// <summary>Personaje visto desde arriba en ángulo: elige el dibujo según la dirección (8) y el paso (quieto + 6). La hoja va por filas: norte, noroeste, oeste…</summary>
+    /// <summary>Personaje visto desde arriba en ángulo: elige el dibujo según la dirección (8) y el paso (quieto + 8). La hoja va por filas: norte, noroeste, oeste…</summary>
     public class DirectionalSprite : MonoBehaviour
     {
-        public const int Directions = 8, Steps = 6, Columns = Steps + 1;
+        public const int Directions = 8, Steps = 8, Columns = Steps + 1;
         const float ViewPitch = 42f * Mathf.Deg2Rad, UnitsPerModel = 192f / 110f / 2.6f;   // la misma cámara con la que se dibujaron las hojas
 
-        [SerializeField] SpriteRenderer target; [SerializeField, Tooltip("56 dibujos: 8 filas de dirección por 7 columnas")] Sprite[] frames;
+        [SerializeField] SpriteRenderer target; [SerializeField, Tooltip("72 dibujos: 8 filas de dirección por 9 columnas")] Sprite[] frames;
         public SpriteRenderer Renderer => target; public int Direction { get; private set; }
 
         /// <summary>angle: grados desde el norte, en sentido antihorario. phase: radianes del paso.</summary>

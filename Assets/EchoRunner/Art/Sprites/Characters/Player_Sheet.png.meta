@@ -216,7 +216,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 110
+  spritePixelsToUnits: 128.3333
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -242,9 +242,9 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 2
-    compressionQuality: 50
-    crunchedCompression: 0
+    textureCompression: 1
+    compressionQuality: 88
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -297,9 +297,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1344
-        width: 192
-        height: 192
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -308,7 +308,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f4ef0f50c83b744b9b3d6acee5b38c2a
+      spriteID: 6140266a3b19d44a4b2f7292fc442627
       internalID: -1349859348
       vertices: []
       indices: 
@@ -318,10 +318,10 @@ TextureImporter:
       name: Player_Sheet_01_N_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 1344
-        width: 192
-        height: 192
+        x: 224
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -330,7 +330,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2c9b0644f85f14c58b5ef7d35cb7ca36
+      spriteID: eedc7d40124b747479e1de7003682603
       internalID: -1054107888
       vertices: []
       indices: 
@@ -340,10 +340,10 @@ TextureImporter:
       name: Player_Sheet_02_N_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 1344
-        width: 192
-        height: 192
+        x: 448
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -352,7 +352,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 59f9c5f6030044ccc9866a10a97577e8
+      spriteID: fc21260c303a344ecbf6f36180691e42
       internalID: -190026521
       vertices: []
       indices: 
@@ -362,10 +362,10 @@ TextureImporter:
       name: Player_Sheet_03_N_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 1344
-        width: 192
-        height: 192
+        x: 672
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -374,7 +374,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: faa66939d92e648f99cb2e807090d3a6
+      spriteID: 885e0106a22324f528e54118e202571f
       internalID: 2079119860
       vertices: []
       indices: 
@@ -384,10 +384,10 @@ TextureImporter:
       name: Player_Sheet_04_N_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 1344
-        width: 192
-        height: 192
+        x: 896
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -396,7 +396,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c65e561c4608f4f0193239903b218c43
+      spriteID: 179f2e1d70ab2495dbf36e0804f8cd06
       internalID: -520941914
       vertices: []
       indices: 
@@ -406,10 +406,10 @@ TextureImporter:
       name: Player_Sheet_05_N_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 1344
-        width: 192
-        height: 192
+        x: 1120
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -418,7 +418,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 40a61680d31e74cc994b53ab582ba213
+      spriteID: a2f69c07b1bda4443a70a8e335e34d33
       internalID: -1224353799
       vertices: []
       indices: 
@@ -428,10 +428,10 @@ TextureImporter:
       name: Player_Sheet_06_N_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 1344
-        width: 192
-        height: 192
+        x: 1344
+        y: 1568
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -440,20 +440,64 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6f263d03de6ef465b8b7379203d1c743
+      spriteID: bc05790719ae24842a930d36e466f8e0
       internalID: -1065246084
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_07_NO_quieto
+      name: Player_Sheet_07_N_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730f6e4e4aab64965bf790934e09df74
+      internalID: 783175580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_08_N_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff6144fd05e34f02b8363a5db99025a
+      internalID: 1630958296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_09_NO_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 1152
-        width: 192
-        height: 192
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -462,20 +506,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 165f47e48224141218dc287545e500be
-      internalID: 694136276
+      spriteID: 5d642b87150984ece9a41d21006451ac
+      internalID: -2067862412
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_08_NO_paso1
+      name: Player_Sheet_10_NO_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 1152
-        width: 192
-        height: 192
+        x: 224
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -484,20 +528,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8032bc09569bb440f8d5b008f2f0b240
-      internalID: -1143849151
+      spriteID: 0e67e76e9d5cd49b18b04056a225ff08
+      internalID: 2020337871
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_09_NO_paso2
+      name: Player_Sheet_11_NO_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 1152
-        width: 192
-        height: 192
+        x: 448
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -506,20 +550,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 675f246c2b208454f91884da30429078
-      internalID: -833947932
+      spriteID: c92fad195a2034d60857e3f265adc751
+      internalID: 1335538335
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_10_NO_paso3
+      name: Player_Sheet_12_NO_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 1152
-        width: 192
-        height: 192
+        x: 672
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -528,20 +572,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 68b9be80ef2b84bce810b687ce239d69
-      internalID: -68491766
+      spriteID: a0d49a13c5c204485befad34e59cc741
+      internalID: 1713790212
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_11_NO_paso4
+      name: Player_Sheet_13_NO_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 1152
-        width: 192
-        height: 192
+        x: 896
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -550,20 +594,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 47d78092f44cf45b2b187c1640933163
-      internalID: -684041603
+      spriteID: 4a20118d585be4f50a39cd1bb1be5478
+      internalID: 1621731006
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_12_NO_paso5
+      name: Player_Sheet_14_NO_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 1152
-        width: 192
-        height: 192
+        x: 1120
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -572,20 +616,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f45c0702183524d74b6c7d57e1c90914
-      internalID: -646649144
+      spriteID: a0a5d7dc3cb9a4d37abfa3dd43393dd8
+      internalID: -42546217
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_13_NO_paso6
+      name: Player_Sheet_15_NO_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 1152
-        width: 192
-        height: 192
+        x: 1344
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -594,20 +638,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c840b0d9ce1c54f2287f8e0f57f41651
-      internalID: -2134327169
+      spriteID: 3b06649944f3342699e3740eb08ec873
+      internalID: 1894059465
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_14_O_quieto
+      name: Player_Sheet_16_NO_paso7
       rect:
         serializedVersion: 2
-        x: 0
-        y: 960
-        width: 192
-        height: 192
+        x: 1568
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -616,20 +660,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 00d1cfaa09b09469691d1a3070a6cefe
-      internalID: 438935817
+      spriteID: 89e89964eaccc4e40bde6440cdc31b7e
+      internalID: 1302294173
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_15_O_paso1
+      name: Player_Sheet_17_NO_paso8
       rect:
         serializedVersion: 2
-        x: 192
-        y: 960
-        width: 192
-        height: 192
+        x: 1792
+        y: 1344
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -638,130 +682,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b9360f6cf185443189115bc984f13f67
-      internalID: -331798864
+      spriteID: 03c2ffcde795b4363b4157260d3176ad
+      internalID: -2118324979
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_16_O_paso2
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 27e5b22b209a14c8897fece73ec528f9
-      internalID: -954619373
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_17_O_paso3
-      rect:
-        serializedVersion: 2
-        x: 576
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d28df3ab28a9844a1966fe77c515c22f
-      internalID: 773659674
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_18_O_paso4
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 32efefb070745498d95f7bb777b833cb
-      internalID: -1533187378
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_19_O_paso5
-      rect:
-        serializedVersion: 2
-        x: 960
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 628a4fd8788314abb899e5fefb3f5622
-      internalID: -717452935
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_20_O_paso6
-      rect:
-        serializedVersion: 2
-        x: 1152
-        y: 960
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b9950507fa9f04bebb083bb13f255204
-      internalID: 634680700
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_21_SO_quieto
+      name: Player_Sheet_18_O_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 768
-        width: 192
-        height: 192
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -770,20 +704,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6c801f6496c074142baa0db24b29b099
-      internalID: 2003861313
+      spriteID: e7fef411a479c417b9a84acec6e4a2a6
+      internalID: 1016602822
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_22_SO_paso1
+      name: Player_Sheet_19_O_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 768
-        width: 192
-        height: 192
+        x: 224
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -792,20 +726,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6cc10a2269c9247b89509145a6697449
-      internalID: 40094410
+      spriteID: a128519559e6e410582cb07354a3c6f7
+      internalID: 887678316
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_23_SO_paso2
+      name: Player_Sheet_20_O_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 768
-        width: 192
-        height: 192
+        x: 448
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -814,20 +748,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 344644a2f70054e09be3c20875eaed41
-      internalID: -1561318438
+      spriteID: e8873e43c7c7045a89a8888c3026fc0d
+      internalID: -121801418
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_24_SO_paso3
+      name: Player_Sheet_21_O_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 768
-        width: 192
-        height: 192
+        x: 672
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -836,20 +770,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 83ea25b7084d442d48e1fd3af075dc22
-      internalID: 1401355203
+      spriteID: be7ce9a07b59d4090beeddd43b3734a4
+      internalID: -1921791756
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_25_SO_paso4
+      name: Player_Sheet_22_O_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 768
-        width: 192
-        height: 192
+        x: 896
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -858,20 +792,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b6194d8e1ec494e76abc22ef833bcb3d
-      internalID: 1888807912
+      spriteID: 0ccd22189267a445c8d4a57a97ef201b
+      internalID: -885348489
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_26_SO_paso5
+      name: Player_Sheet_23_O_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 768
-        width: 192
-        height: 192
+        x: 1120
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -880,20 +814,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ea70cc8fb8cf246db892efb7f389ab8c
-      internalID: 70694197
+      spriteID: d603b5f655bb84a7d8a1beb420d167e2
+      internalID: -795495611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_27_SO_paso6
+      name: Player_Sheet_24_O_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 768
-        width: 192
-        height: 192
+        x: 1344
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -902,20 +836,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c4fa50f248a394410a9c6a8bd454c042
-      internalID: -1386587979
+      spriteID: 3db78016732984f1b8c40abb80278ec7
+      internalID: 2141112598
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_28_S_quieto
+      name: Player_Sheet_25_O_paso7
       rect:
         serializedVersion: 2
-        x: 0
-        y: 576
-        width: 192
-        height: 192
+        x: 1568
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -924,20 +858,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 21b2c8cf4da1343ac9246c105e6a6117
-      internalID: 326667415
+      spriteID: b18ab9649b8e94f15824844c768d938e
+      internalID: 162724783
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_29_S_paso1
+      name: Player_Sheet_26_O_paso8
       rect:
         serializedVersion: 2
-        x: 192
-        y: 576
-        width: 192
-        height: 192
+        x: 1792
+        y: 1120
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -946,130 +880,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 685fe7cb36ee048eaa0293ff2da25c1d
-      internalID: 262377685
+      spriteID: fc6c56eec4f634302a94734c667fd14a
+      internalID: 2022730885
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_30_S_paso2
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6a812b0bff65b4ef3bcfea41d07066f4
-      internalID: -2147476837
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_31_S_paso3
-      rect:
-        serializedVersion: 2
-        x: 576
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a854fa525767c425cbb023e4030b19c8
-      internalID: -930522245
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_32_S_paso4
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2544d6a63719147a1889a35733e7c089
-      internalID: -718190969
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_33_S_paso5
-      rect:
-        serializedVersion: 2
-        x: 960
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 4f75b92dbf94c4d01b8b2cafd8e3753f
-      internalID: 1648560183
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_34_S_paso6
-      rect:
-        serializedVersion: 2
-        x: 1152
-        y: 576
-        width: 192
-        height: 192
-      alignment: 9
-      pivot: {x: 0.5, y: 0.3}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 0bbd51e7c47594118bb6d5a5dbacea67
-      internalID: -1332991463
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Sheet_35_SE_quieto
+      name: Player_Sheet_27_SO_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 384
-        width: 192
-        height: 192
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1078,20 +902,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2609090f86d2c4ee2a964c1d9836c688
-      internalID: 760609953
+      spriteID: 1d7baa760b62849bfb709ec93c0649d9
+      internalID: -1833603419
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_36_SE_paso1
+      name: Player_Sheet_28_SO_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 384
-        width: 192
-        height: 192
+        x: 224
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1100,20 +924,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c45ded101bbe0440cb8ecacca903a529
-      internalID: -58992085
+      spriteID: 43a6e11b7993f46ad86b167693f1e761
+      internalID: -261894066
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_37_SE_paso2
+      name: Player_Sheet_29_SO_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 384
-        width: 192
-        height: 192
+        x: 448
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1122,20 +946,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d9d5b4157241d445681d0cebdc026263
-      internalID: 450599821
+      spriteID: b6e33ce14933b4bc4bb2bf6f0da57f32
+      internalID: -523127907
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_38_SE_paso3
+      name: Player_Sheet_30_SO_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 384
-        width: 192
-        height: 192
+        x: 672
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1144,20 +968,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1682f3f15aba84c8bbd99a3464f5792c
-      internalID: -2064201039
+      spriteID: 80c544e5a1ac14418980cd1a2519c2c3
+      internalID: 1059874218
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_39_SE_paso4
+      name: Player_Sheet_31_SO_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 384
-        width: 192
-        height: 192
+        x: 896
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1166,20 +990,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6050db6fd85604583bacd5fed002a0db
-      internalID: 903694281
+      spriteID: 3a70ced5ca7654c968511767d1fabe03
+      internalID: -1215176294
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_40_SE_paso5
+      name: Player_Sheet_32_SO_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 384
-        width: 192
-        height: 192
+        x: 1120
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1188,20 +1012,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3283ca774fed54bb8912dc3298d683b8
-      internalID: -1351571766
+      spriteID: 603b8fab860bf4d8aad14c5bcff6f178
+      internalID: -2057953870
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_41_SE_paso6
+      name: Player_Sheet_33_SO_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 384
-        width: 192
-        height: 192
+        x: 1344
+        y: 896
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1210,20 +1034,64 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6935a7c09353c4f918146b874034f9d2
-      internalID: -1798070986
+      spriteID: 0e59cc597d0a5410caf0e5119e3f22f1
+      internalID: -72922910
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_42_E_quieto
+      name: Player_Sheet_34_SO_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 896
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3784bc8d8316a41ecbf67bf142245da7
+      internalID: -800946772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_35_SO_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 896
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4cec0fb1ee7f493a9276811350af23b
+      internalID: -1510389007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_36_S_quieto
       rect:
         serializedVersion: 2
         x: 0
-        y: 192
-        width: 192
-        height: 192
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1232,20 +1100,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9e5d5639a02d480fbee432592c2dc3e
-      internalID: -1776676209
+      spriteID: dffff1d89a0d64ab3b598d516ed7fda5
+      internalID: 1030455240
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_43_E_paso1
+      name: Player_Sheet_37_S_paso1
       rect:
         serializedVersion: 2
-        x: 192
-        y: 192
-        width: 192
-        height: 192
+        x: 224
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1254,20 +1122,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 95b3d218b52db48ecb8d3b861ecd3249
-      internalID: -246523437
+      spriteID: 3bd4037efaa1048748e99f5265b916b0
+      internalID: 527892393
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_44_E_paso2
+      name: Player_Sheet_38_S_paso2
       rect:
         serializedVersion: 2
-        x: 384
-        y: 192
-        width: 192
-        height: 192
+        x: 448
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1276,20 +1144,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8d7d705e67ec241ee88c1ed996bbf34e
-      internalID: -512083151
+      spriteID: b8b90443a02554f8bb1d2f8ec8f0ec7f
+      internalID: -2033007553
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_45_E_paso3
+      name: Player_Sheet_39_S_paso3
       rect:
         serializedVersion: 2
-        x: 576
-        y: 192
-        width: 192
-        height: 192
+        x: 672
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1298,20 +1166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9436e874948ef479d8b860e19c7baf54
-      internalID: 189054340
+      spriteID: f6a7eed712f594246b0fb403e6b115c5
+      internalID: -914268376
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_46_E_paso4
+      name: Player_Sheet_40_S_paso4
       rect:
         serializedVersion: 2
-        x: 768
-        y: 192
-        width: 192
-        height: 192
+        x: 896
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1320,20 +1188,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4240ad24f8a8f429185fa60ceb8b64fb
-      internalID: 1960706232
+      spriteID: b3cad30c530f64bbbbb7fa4f54df574e
+      internalID: -734901588
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_47_E_paso5
+      name: Player_Sheet_41_S_paso5
       rect:
         serializedVersion: 2
-        x: 960
-        y: 192
-        width: 192
-        height: 192
+        x: 1120
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1342,20 +1210,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b245c38d04c4146b2849ca98286d3f78
-      internalID: 654116271
+      spriteID: 2366c355f24694e05b9e7b80dc37174d
+      internalID: -2059147479
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_48_E_paso6
+      name: Player_Sheet_42_S_paso6
       rect:
         serializedVersion: 2
-        x: 1152
-        y: 192
-        width: 192
-        height: 192
+        x: 1344
+        y: 672
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1364,20 +1232,460 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 070fa88c4889d4d2cac141dbee80e37e
-      internalID: 90406278
+      spriteID: cb78c81f6ce0b4bc599159a36cab1431
+      internalID: -738530379
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_49_NE_quieto
+      name: Player_Sheet_43_S_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 672
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367e5b003ee444650a5677dfbc5ad160
+      internalID: 857030433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_44_S_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 672
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1d40ea3dc424250aa3695d79836e8f
+      internalID: 671198776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_45_SE_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ec63f0d27f849a4ae4dc37986b341d
+      internalID: -1293431803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_46_SE_paso1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb31c2a3c41fd48fe802fb1f04ee5984
+      internalID: -1314385752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_47_SE_paso2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 095a7ee3d11684745a6fd064a1c4b2c5
+      internalID: 415115558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_48_SE_paso3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b86bec335f034b7f85303f8ebb813de
+      internalID: -1352969397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_49_SE_paso4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d383adcb5f18946f08adb969c19776b5
+      internalID: 1700915935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_50_SE_paso5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46171e851bf384cf8958f4a2b8259397
+      internalID: -2101471709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_51_SE_paso6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7f97a4e21f74c0c9e618d4ecefea56
+      internalID: 31256097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_52_SE_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6db469866e64b3fa143c8bebc66971
+      internalID: 1154877726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_53_SE_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 448
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8df577122cdb4108b669742dd5d59ed
+      internalID: -855743242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_54_E_quieto
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5d3ad0d3aafd4907ad55cc02ad354d1
+      internalID: 1927299124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_55_E_paso1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd3c2c3aa1dd46f4beeb9d1c29f6fd9
+      internalID: 851873528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_56_E_paso2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc175beca99b9427d8e38a810eff59ef
+      internalID: -845425999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_57_E_paso3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713b1e7a04258415d828063b4b167be0
+      internalID: 1547081789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_58_E_paso4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b908f6dc259cf400098552a9f8dec0bd
+      internalID: -575903498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_59_E_paso5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509124ec4015f4c7a9ab11f5ce5b5aa0
+      internalID: -1976680958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_60_E_paso6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3185224110e745ff8d3fc73ff41e39e
+      internalID: -211220705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_61_E_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c6f8fb54146d4c96bc3013c6a087fa0
+      internalID: -449536628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_62_E_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 224
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e77a8a2071444160a53c5a641d6fbfd
+      internalID: 1849548718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_63_NE_quieto
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1386,20 +1694,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1a88a44fb010c41588ccd2cc92288abf
-      internalID: -1883164793
+      spriteID: 7e58a35f9040c46549aa31f10be6d1e0
+      internalID: -490823812
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_50_NE_paso1
+      name: Player_Sheet_64_NE_paso1
       rect:
         serializedVersion: 2
-        x: 192
+        x: 224
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1408,20 +1716,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9121fb26e44064492975827d6f884d05
-      internalID: -332283889
+      spriteID: 8d2b9ecefd5a14994b2537cc2d5e9f18
+      internalID: 1200262453
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_51_NE_paso2
+      name: Player_Sheet_65_NE_paso2
       rect:
         serializedVersion: 2
-        x: 384
+        x: 448
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1430,20 +1738,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: de5c9ec0119794a3398292a99bfbfecd
-      internalID: -1434036970
+      spriteID: 6166ab6cd27fd447bbb1787651d21b82
+      internalID: -1074282891
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_52_NE_paso3
+      name: Player_Sheet_66_NE_paso3
       rect:
         serializedVersion: 2
-        x: 576
+        x: 672
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1452,20 +1760,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6a9d7ccff8ea34d65abb2efc14dfc6c7
-      internalID: -1527332887
+      spriteID: b2ffadbf249964f8ca46249227941996
+      internalID: 2028324961
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_53_NE_paso4
+      name: Player_Sheet_67_NE_paso4
       rect:
         serializedVersion: 2
-        x: 768
+        x: 896
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1474,20 +1782,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 23cc2481f11fd41a79ba1290d435db87
-      internalID: 516776067
+      spriteID: c9bcfa7218f994204bae4f3b3dba1cac
+      internalID: 1366680171
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_54_NE_paso5
+      name: Player_Sheet_68_NE_paso5
       rect:
         serializedVersion: 2
-        x: 960
+        x: 1120
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1496,20 +1804,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 48c797002805d43b49cf9694988ad4db
-      internalID: 115061931
+      spriteID: c5bc29e2b0cd4483fad1e9e7b1cde327
+      internalID: 319476739
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Sheet_55_NE_paso6
+      name: Player_Sheet_69_NE_paso6
       rect:
         serializedVersion: 2
-        x: 1152
+        x: 1344
         y: 0
-        width: 192
-        height: 192
+        width: 224
+        height: 224
       alignment: 9
       pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1518,8 +1826,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7ddb0b7d432284fe487367b873350a2a
-      internalID: 1434054236
+      spriteID: 7e36b9797bb7c46ff9eeb2fc57e161ab
+      internalID: 1325209811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_70_NE_paso7
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 0
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644a44babc10b435cb50147157db2c91
+      internalID: -1871556054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Sheet_71_NE_paso8
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90eac43789926423bab2841b3fc7e0d4
+      internalID: 1564401402
       vertices: []
       indices: 
       edges: []
@@ -1545,55 +1897,71 @@ TextureImporter:
       Player_Sheet_04_N_paso4: -520941914
       Player_Sheet_05_N_paso5: -1224353799
       Player_Sheet_06_N_paso6: -1065246084
-      Player_Sheet_07_NO_quieto: 694136276
-      Player_Sheet_08_NO_paso1: -1143849151
-      Player_Sheet_09_NO_paso2: -833947932
-      Player_Sheet_10_NO_paso3: -68491766
-      Player_Sheet_11_NO_paso4: -684041603
-      Player_Sheet_12_NO_paso5: -646649144
-      Player_Sheet_13_NO_paso6: -2134327169
-      Player_Sheet_14_O_quieto: 438935817
-      Player_Sheet_15_O_paso1: -331798864
-      Player_Sheet_16_O_paso2: -954619373
-      Player_Sheet_17_O_paso3: 773659674
-      Player_Sheet_18_O_paso4: -1533187378
-      Player_Sheet_19_O_paso5: -717452935
-      Player_Sheet_20_O_paso6: 634680700
-      Player_Sheet_21_SO_quieto: 2003861313
-      Player_Sheet_22_SO_paso1: 40094410
-      Player_Sheet_23_SO_paso2: -1561318438
-      Player_Sheet_24_SO_paso3: 1401355203
-      Player_Sheet_25_SO_paso4: 1888807912
-      Player_Sheet_26_SO_paso5: 70694197
-      Player_Sheet_27_SO_paso6: -1386587979
-      Player_Sheet_28_S_quieto: 326667415
-      Player_Sheet_29_S_paso1: 262377685
-      Player_Sheet_30_S_paso2: -2147476837
-      Player_Sheet_31_S_paso3: -930522245
-      Player_Sheet_32_S_paso4: -718190969
-      Player_Sheet_33_S_paso5: 1648560183
-      Player_Sheet_34_S_paso6: -1332991463
-      Player_Sheet_35_SE_quieto: 760609953
-      Player_Sheet_36_SE_paso1: -58992085
-      Player_Sheet_37_SE_paso2: 450599821
-      Player_Sheet_38_SE_paso3: -2064201039
-      Player_Sheet_39_SE_paso4: 903694281
-      Player_Sheet_40_SE_paso5: -1351571766
-      Player_Sheet_41_SE_paso6: -1798070986
-      Player_Sheet_42_E_quieto: -1776676209
-      Player_Sheet_43_E_paso1: -246523437
-      Player_Sheet_44_E_paso2: -512083151
-      Player_Sheet_45_E_paso3: 189054340
-      Player_Sheet_46_E_paso4: 1960706232
-      Player_Sheet_47_E_paso5: 654116271
-      Player_Sheet_48_E_paso6: 90406278
-      Player_Sheet_49_NE_quieto: -1883164793
-      Player_Sheet_50_NE_paso1: -332283889
-      Player_Sheet_51_NE_paso2: -1434036970
-      Player_Sheet_52_NE_paso3: -1527332887
-      Player_Sheet_53_NE_paso4: 516776067
-      Player_Sheet_54_NE_paso5: 115061931
-      Player_Sheet_55_NE_paso6: 1434054236
+      Player_Sheet_07_N_paso7: 783175580
+      Player_Sheet_08_N_paso8: 1630958296
+      Player_Sheet_09_NO_quieto: -2067862412
+      Player_Sheet_10_NO_paso1: 2020337871
+      Player_Sheet_11_NO_paso2: 1335538335
+      Player_Sheet_12_NO_paso3: 1713790212
+      Player_Sheet_13_NO_paso4: 1621731006
+      Player_Sheet_14_NO_paso5: -42546217
+      Player_Sheet_15_NO_paso6: 1894059465
+      Player_Sheet_16_NO_paso7: 1302294173
+      Player_Sheet_17_NO_paso8: -2118324979
+      Player_Sheet_18_O_quieto: 1016602822
+      Player_Sheet_19_O_paso1: 887678316
+      Player_Sheet_20_O_paso2: -121801418
+      Player_Sheet_21_O_paso3: -1921791756
+      Player_Sheet_22_O_paso4: -885348489
+      Player_Sheet_23_O_paso5: -795495611
+      Player_Sheet_24_O_paso6: 2141112598
+      Player_Sheet_25_O_paso7: 162724783
+      Player_Sheet_26_O_paso8: 2022730885
+      Player_Sheet_27_SO_quieto: -1833603419
+      Player_Sheet_28_SO_paso1: -261894066
+      Player_Sheet_29_SO_paso2: -523127907
+      Player_Sheet_30_SO_paso3: 1059874218
+      Player_Sheet_31_SO_paso4: -1215176294
+      Player_Sheet_32_SO_paso5: -2057953870
+      Player_Sheet_33_SO_paso6: -72922910
+      Player_Sheet_34_SO_paso7: -800946772
+      Player_Sheet_35_SO_paso8: -1510389007
+      Player_Sheet_36_S_quieto: 1030455240
+      Player_Sheet_37_S_paso1: 527892393
+      Player_Sheet_38_S_paso2: -2033007553
+      Player_Sheet_39_S_paso3: -914268376
+      Player_Sheet_40_S_paso4: -734901588
+      Player_Sheet_41_S_paso5: -2059147479
+      Player_Sheet_42_S_paso6: -738530379
+      Player_Sheet_43_S_paso7: 857030433
+      Player_Sheet_44_S_paso8: 671198776
+      Player_Sheet_45_SE_quieto: -1293431803
+      Player_Sheet_46_SE_paso1: -1314385752
+      Player_Sheet_47_SE_paso2: 415115558
+      Player_Sheet_48_SE_paso3: -1352969397
+      Player_Sheet_49_SE_paso4: 1700915935
+      Player_Sheet_50_SE_paso5: -2101471709
+      Player_Sheet_51_SE_paso6: 31256097
+      Player_Sheet_52_SE_paso7: 1154877726
+      Player_Sheet_53_SE_paso8: -855743242
+      Player_Sheet_54_E_quieto: 1927299124
+      Player_Sheet_55_E_paso1: 851873528
+      Player_Sheet_56_E_paso2: -845425999
+      Player_Sheet_57_E_paso3: 1547081789
+      Player_Sheet_58_E_paso4: -575903498
+      Player_Sheet_59_E_paso5: -1976680958
+      Player_Sheet_60_E_paso6: -211220705
+      Player_Sheet_61_E_paso7: -449536628
+      Player_Sheet_62_E_paso8: 1849548718
+      Player_Sheet_63_NE_quieto: -490823812
+      Player_Sheet_64_NE_paso1: 1200262453
+      Player_Sheet_65_NE_paso2: -1074282891
+      Player_Sheet_66_NE_paso3: 2028324961
+      Player_Sheet_67_NE_paso4: 1366680171
+      Player_Sheet_68_NE_paso5: 319476739
+      Player_Sheet_69_NE_paso6: 1325209811
+      Player_Sheet_70_NE_paso7: -1871556054
+      Player_Sheet_71_NE_paso8: 1564401402
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
