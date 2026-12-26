@@ -11,7 +11,7 @@ namespace EchoRanking.Cloud
     /// <summary>Lo que recibe el juego al enviar una partida.</summary>
     public class RankingResult
     {
-        public bool Accepted; public string Reason = "";
+        public bool Accepted, NewRecord; public string Reason = "";
         public int Points, LevelBest, LevelRank, Total, GlobalRank; public string LevelTier = "", GlobalTier = "";
     }
 
@@ -28,7 +28,7 @@ namespace EchoRanking.Cloud
     public class Ranking
     {
         public string RunId; public int RunLevel; public long RunStart;
-        public int WeekNumber; public int[] Best = new int[0];
+        public int WeekNumber; public int[] Best = new int[0]; public int[] Record = new int[0];
 
         readonly ILogger<Ranking> logger;
         public Ranking(ILogger<Ranking> logger) => this.logger = logger;
@@ -60,10 +60,21 @@ namespace EchoRanking.Cloud
             best[level] = Math.Max(best[level], points); int total = 0; foreach (int b in best) total += b;
 
             var one = await Write(context, api, RankingRules.LevelBoard(level), best[level]); var all = await Write(context, api, RankingRules.GlobalBoard, total);
-            RunId = null; WeekNumber = week; Best = best;   // solo se consume si las dos escrituras han ido bien
+
+            // Récord histórico: solo se escribe lo que mejora. Incluye las marcas semanales guardadas antes de existir esta tabla.
+            var record = new int[RankingRules.Levels]; if (Record != null) Array.Copy(Record, record, Math.Min(Record.Length, record.Length));
+            bool improved = false, first = record[level] == 0; int before = record[level];
+            for (int i = 0; i < record.Length; i++)
+            {
+                int known = Best != null && i < Best.Length ? Math.Max(Best[i], best[i]) : best[i]; if (known <= record[i]) continue;
+                record[i] = known; improved = true; await Write(context, api, RankingRules.RecordBoard(i), known);
+            }
+            if (improved) { int sum = 0; foreach (int r in record) sum += r; await Write(context, api, RankingRules.GlobalRecordBoard, sum); }
+
+            RunId = null; WeekNumber = week; Best = best; Record = record;   // solo se consume si todas las escrituras han ido bien
             return new RankingResult
             {
-                Accepted = true, Points = points, LevelBest = best[level], Total = total,
+                Accepted = true, NewRecord = !first && record[level] > before, Points = points, LevelBest = best[level], Total = total,
                 LevelRank = one.Rank + 1, LevelTier = one.Tier ?? "", GlobalRank = all.Rank + 1, GlobalTier = all.Tier ?? ""
             };
         }

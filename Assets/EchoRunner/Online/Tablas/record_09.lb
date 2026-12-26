@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ugs-config-schemas.unity3d.com/v1/leaderboards.schema.json",
+  "SortOrder": "desc",
+  "UpdateType": "keepBest",
+  "Name": "Record 09",
+  "TieringConfig": {
+    "Strategy": "score",
+    "Tiers": [
+      {
+        "Id": "oro",
+        "Cutoff": 7500
+      },
+      {
+        "Id": "plata",
+        "Cutoff": 5500
+      },
+      {
+        "Id": "bronce"
+      }
+    ]
+  }
+}

@@ -33,6 +33,9 @@ namespace EchoRanking.Cloud
 
         public static string LevelBoard(int level) => $"nivel_{level + 1:00}";
         public const string GlobalBoard = "global";
+        /// <summary>Récords históricos: las mismas tablas, sin reinicio.</summary>
+        public static string RecordBoard(int level) => $"record_{level + 1:00}";
+        public const string GlobalRecordBoard = "record_global";
 
         /// <summary>Devuelve null si la partida es posible, o el motivo del rechazo.</summary>
         public static string Check(int level, int pulses, int detections, double time, double serverSeconds)

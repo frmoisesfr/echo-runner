@@ -55,4 +55,10 @@ Usa Unity Leaderboards, acceso anónimo y Cloud Code, en el proyecto de Unity Cl
 
 Al cambiar un laberinto, su par o la velocidad del jugador, actualiza `RankingRules.cs`: la prueba `ElServidorConoceLosNivelesActuales` avisa si no coincide. Los cambios en `Online` solo llegan a los jugadores tras desplegarlos desde *Services > Deployment*. Para volver a desplegar una tabla (`Online/Tablas/*.lb`), pon antes en `Start` el próximo lunes, porque el servicio no admite fechas pasadas.
 
-Jugar en el editor también puntúa en las tablas reales. Para vaciar una: *Services > Deployment*, botón derecho sobre ella y *Reset Leaderboard*.
+El editor y las compilaciones abiertas en `http://localhost` usan el entorno `pruebas`, con sus propias tablas: jugar ahí no toca las reales. Despliega primero en `pruebas` y después en `production`; el entorno activo se elige en *Project Settings > Services > Environments*. Para compilar la versión pública, deja activo `production`.
+
+### Rival, retos y salón de la fama
+- **Rival:** al terminar un nivel, `ResultScreen` enseña cuántos puntos faltan para superar a quien va justo por delante. Si hay un reto aceptado, se muestra el reto.
+- **Retos:** el botón *Retar* comparte `?reto=nivel-puntos-apodo` (`ChallengeService.cs`, `Pantalla_Reto`). El enlace es solo un objetivo y cualquiera puede editarlo: nunca da puntos.
+- **Récords:** tablas `record_XX` y `record_global`, sin reinicio. El servidor solo escribe en ellas cuando una marca mejora.
+- **Campeones:** el primero de cada semana cerrada, leído del archivo de cada tabla. La temporada 1 empieza el 28-12-2026; lo jugado antes no da corona (`RankingService.SeasonOne`).

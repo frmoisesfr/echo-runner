@@ -52,6 +52,24 @@ namespace EchoRunner.Tests
             Assert.AreEqual(TimeSpan.FromSeconds(1), RankingService.UntilReset(monday.AddSeconds(-1))); Assert.AreEqual(TimeSpan.FromDays(7), RankingService.UntilReset(monday));
         }
 
+        [Test] public void LasTemporadasDeCampeonesCoincidenConElServidor()
+        {
+            Assert.AreEqual(0, RankingRules.Week(RankingService.SeasonOne)); Assert.AreEqual(0, RankingService.SeasonEnding(RankingService.SeasonOne), "lo anterior a la primera temporada no da corona");
+            Assert.AreEqual(1, RankingService.SeasonEnding(RankingService.SeasonOne.AddDays(7).AddSeconds(5)));
+        }
+
+        [TestCase(0, "Muñón_7")] [TestCase(11, "a-b-c")] [TestCase(3, "")]
+        public void ElEnlaceDeUnRetoSeLeeIgualQueSeEscribe(int level, string name)
+        {
+            var c = ChallengeService.Parse("https://x.io/juego/" + ChallengeService.Query(new ChallengeService.Challenge { level = level, points = 8583, name = name })).Value;
+            Assert.AreEqual(level, c.level); Assert.AreEqual(8583, c.points); Assert.AreEqual(name == "" ? ChallengeService.Anonymous : name, c.name);
+        }
+
+        [TestCase("https://x.io/")] [TestCase("https://x.io/?reto=")] [TestCase("https://x.io/?reto=0-500-Ana")] [TestCase("https://x.io/?reto=1-99999-Ana")] [TestCase("https://x.io/?reto=1--5-Ana")] [TestCase("https://x.io/?reto=a-b")]
+        public void SeIgnoranLosRetosMalFormados(string url) => Assert.IsNull(ChallengeService.Parse(url));
+
+        [Test] public void UnApodoNoPermitidoNoSeEnsena() => Assert.AreEqual(ChallengeService.Anonymous, ChallengeService.Parse("https://x.io/?reto=1-500-%3Csize%3D99%3E").Value.name);
+
         [TestCase("Eco_7", true)] [TestCase("Muñón", true)] [TestCase("ab", false)] [TestCase("a b c", false)] [TestCase("<size=99>", false)] [TestCase("demasiadolargo", false)] [TestCase("M1erda", false)] [TestCase("", false)]
         public void ElApodoSeComprueba(string name, bool ok) => Assert.AreEqual(ok, Nickname.Problem(name) == null, Nickname.Problem(name));
 

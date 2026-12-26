@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace EchoRunner
 {
-    public enum ScreenId { Menu, Levels, Hud, Pause, Result, GameOver, Settings, Achievements, Ranking }
+    public enum ScreenId { Menu, Levels, Hud, Pause, Result, GameOver, Settings, Achievements, Ranking, Challenge }
 
     /// <summary>Base de todas las pantallas: entrada escalonada de sus elementos y salida rápida.</summary>
     [RequireComponent(typeof(CanvasGroup))]

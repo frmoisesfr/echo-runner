@@ -31,7 +31,14 @@ namespace EchoRunner
         void OnDisable() { GameEvents.PulseEmitted -= OnPulse; }
         void OnPulse(bool charged) { if (State == GameState.Playing) pulses++; }
 
-        void Start() { InputReader.Instance.PausePressed += TogglePause; LoadAttract(); transition.SetClosed(); transition.Open(new Vector2(.5f, .62f), .2f); ui.Show(ScreenId.Menu); }
+        void Start() { InputReader.Instance.PausePressed += TogglePause; LoadAttract(); transition.SetClosed(); transition.Open(new Vector2(.5f, .62f), .2f); ui.Show(ScreenId.Menu); OfferChallenge(); }
+
+        void OfferChallenge()
+        {
+            var c = ChallengeService.Pending; if (!c.HasValue) return; if (c.Value.level >= LevelManager.Instance.Catalog.Count) { ChallengeService.Pending = null; return; }
+            ui.ShowOverlay(ScreenId.Challenge);
+        }
+
         protected override void OnDestroy() { base.OnDestroy(); if (InputReader.Instance) InputReader.Instance.PausePressed -= TogglePause; Time.timeScale = 1f; }
 
         void SetState(GameState s) { State = s; GameEvents.StateChanged?.Invoke(s); }
@@ -69,6 +76,7 @@ namespace EchoRunner
         IEnumerator BeginRoutine()
         {
             busy = true; SetState(GameState.Loading); AudioManager.Play(Sfx.Transition); yield return transition.Close(new Vector2(.5f, .5f)); Time.timeScale = 1f;
+            if (ChallengeService.Beaten) { ChallengeService.Active = null; ChallengeService.Beaten = false; }
             if (Mode == GameMode.Campaign) RankingService.BeginRun(LevelIndex);
             ui.HideAll(true); FxDirector.ResetAll(); SetThreat(ThreatLevel.Calm); GameEvents.HintRequested?.Invoke(null);
             pulses = detections = 0; time = 0f; ShardsTaken = 0;
@@ -93,7 +101,10 @@ namespace EchoRunner
 
             ui.HideIntro(); cameraRig.Follow(player.transform, 1f); player.Visual.Appear(); yield return Wait(.75f);
             player.SetControl(true); ui.Show(ScreenId.Hud); SetState(GameState.Playing); busy = false;
-            if (!string.IsNullOrEmpty(info.hint)) GameEvents.HintRequested?.Invoke(info.hint);
+            // quien llega por un reto puede no haber jugado nunca: empieza por la pista de los controles
+            var rival = Mode == GameMode.Campaign ? ChallengeService.For(LevelIndex) : null; if (rival.HasValue) GameEvents.Toast?.Invoke("Reto de " + rival.Value.name, $"Supera {RankingRow.Number(rival.Value.points)} puntos");
+            string hint = rival.HasValue && ProgressService.TotalStars == 0 ? lm.Catalog.levels[0].hint : info.hint;
+            if (!string.IsNullOrEmpty(hint)) GameEvents.HintRequested?.Invoke(hint);
             if (Mode == GameMode.Lab || lm.Current.Shards.Length == 0) lm.Current.Exit.Open(true);
         }
 
