@@ -27,6 +27,11 @@ namespace EchoRunner.Tests
             Assert.IsNotNull(RankingRules.Check(12, 2, 0, 200, 250)); Assert.IsNotNull(RankingRules.Check(0, 2, 0, double.NaN, 25)); Assert.IsNotNull(RankingRules.Check(0, 2, 0, double.PositiveInfinity, 25));
         }
 
+        /// <summary>El fallo del 26-12-2026: el servidor dormido se enteraba tarde del comienzo y la partida del primer nivel se perdía.</summary>
+        [TestCase(14f, 0f)] [TestCase(14f, 5f)] [TestCase(14f, 30f)] [TestCase(120f, 20f)]
+        public void UnaPartidaAnotadaTardeTambienPuntua(float time, float sinceRegistered)
+            => Assert.IsNull(RankingRules.Check(0, 3, 0, time, sinceRegistered + RankingService.SecondsToWait(time, sinceRegistered)));
+
         /// <summary>Si falla: actualiza RankingRules con los valores del mensaje y despliega el módulo EchoRanking.</summary>
         [Test] public void ElServidorConoceLosNivelesActuales()
         {

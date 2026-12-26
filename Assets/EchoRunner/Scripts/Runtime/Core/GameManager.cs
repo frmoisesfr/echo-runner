@@ -31,7 +31,7 @@ namespace EchoRunner
         void OnDisable() { GameEvents.PulseEmitted -= OnPulse; }
         void OnPulse(bool charged) { if (State == GameState.Playing) pulses++; }
 
-        void Start() { InputReader.Instance.PausePressed += TogglePause; LoadAttract(); transition.SetClosed(); transition.Open(new Vector2(.5f, .62f), .2f); ui.Show(ScreenId.Menu); OfferChallenge(); }
+        void Start() { InputReader.Instance.PausePressed += TogglePause; LoadAttract(); transition.SetClosed(); transition.Open(new Vector2(.5f, .62f), .2f); ui.Show(ScreenId.Menu); OfferChallenge(); RankingService.Warm(); }
 
         void OfferChallenge()
         {

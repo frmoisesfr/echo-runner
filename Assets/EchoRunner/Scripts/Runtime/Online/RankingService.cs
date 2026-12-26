@@ -33,10 +33,12 @@ namespace EchoRunner
         public static RankRow? Rival { get; private set; }
         public static event Action Changed;
 
-        static Task ready; static RankingClient client; static string runId; static int runLevel = -1; static Task<string> starting; static int submission;
+        /// <summary>Una partida anotada en el servidor. Registered es el instante local en que respondió.</summary>
+        class Run { public int level; public Task<string> start; public string id; public float registered; public bool finishing; }
+        static Task ready; static RankingClient client; static Run current; static Task lastStart = Task.CompletedTask, lastFinish = Task.CompletedTask; static int submission;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void ResetStatics() { Enabled = true; State = SubmitState.None; Changed = null; ready = null; client = null; runId = null; runLevel = -1; starting = null; submission = 0; }
+        static void ResetStatics() { Enabled = true; State = SubmitState.None; Changed = null; ready = null; client = null; current = null; lastStart = lastFinish = Task.CompletedTask; submission = 0; }
 
         public static bool HasName => PlayerPrefs.HasKey(ChosenKey);
         public static string Name => PlayerPrefs.GetString(ChosenKey, "");
@@ -53,8 +55,12 @@ namespace EchoRunner
             if (UnityServices.State != ServicesInitializationState.Initialized) await UnityServices.InitializeAsync(Options());
             var auth = AuthenticationService.Instance; if (!auth.IsSignedIn) await auth.SignInAnonymouslyAsync();
             client = new RankingClient(auth.PlayerId);
-            string current = await auth.GetPlayerNameAsync(false); string wanted = HasName ? Name : Nickname.Default;
-            if (string.IsNullOrEmpty(current) || !current.StartsWith(wanted + "#")) await auth.UpdatePlayerNameAsync(wanted);
+            try
+            {
+                string known = await auth.GetPlayerNameAsync(false); string wanted = HasName ? Name : Nickname.Default;
+                if (string.IsNullOrEmpty(known) || !known.StartsWith(wanted + "#")) await auth.UpdatePlayerNameAsync(wanted);
+            }
+            catch (Exception e) { Quiet(e); }   // sin apodo también se puntúa: se vuelve a intentar en la próxima sesión
         }
 
         /// <summary>El editor y las compilaciones servidas en local usan un entorno aparte: probar no ensucia las tablas reales.</summary>
@@ -65,41 +71,78 @@ namespace EchoRunner
         }
 
         // ------------------------------------------------------------------ partida
+        /// <summary>Conecta y despierta el servidor desde el menú: tras un rato sin uso, su primera respuesta tarda más de 20 segundos.</summary>
+        public static async void Warm()
+        {
+            for (int attempt = 0; attempt < 3 && Enabled; attempt++)
+                try { await Ready(); await client.StartRun(-1); return; }   // un nivel que no existe: responde sin anotar nada
+                catch (Exception e) { Quiet(e); await Awaitable.WaitForSecondsAsync(1f + attempt); }
+        }
+
         /// <summary>Avisa al servidor del comienzo. Si la partida anterior de este nivel no se llegó a enviar, sirve la misma.</summary>
         public static void BeginRun(int level)
         {
             submission++; Rival = null; SetState(SubmitState.None); if (!Enabled) return;
-            if (runLevel == level && (runId != null || starting != null && !starting.IsCompleted)) return;
-            runLevel = level; runId = null; starting = StartOnServer(level);
+            if (current != null && current.level == level && (current.id != null || !current.start.IsCompleted)) return;
+            current = new Run { level = level }; Register(current, 5);
         }
 
-        static async Task<string> StartOnServer(int level)
+        static void Register(Run run, int attempts)
         {
-            try { await Ready(); string id = await client.StartRun(level); if (runLevel == level) runId = id; return id; }
-            catch (Exception e) { Quiet(e); return null; }
+            // al enviar no se espera a nadie: los comienzos posteriores ya esperan a este envío
+            if (run.finishing) { run.start = StartOnServer(run, attempts, Task.CompletedTask); return; }
+            lastStart = run.start = StartOnServer(run, attempts, Task.WhenAll(lastStart, lastFinish));
         }
 
-        public static async void FinishRun(int level, int pulses, int detections, float time)
+        /// <summary>El servidor recuerda una sola partida por jugador: cada comienzo espera a que se resuelva lo anterior.</summary>
+        static async Task<string> StartOnServer(Run run, int attempts, Task previous)
+        {
+            await previous;
+            for (int attempt = 0; attempt < attempts && (run == current || run.finishing); attempt++)
+            {
+                try { await Ready(); string id = await client.StartRun(run.level); run.registered = Time.realtimeSinceStartup; return run.id = id; }
+                catch (Exception e) { Quiet(e); }
+                await Awaitable.WaitForSecondsAsync(Mathf.Min(8f, 1 << attempt));
+            }
+            return null;
+        }
+
+        /// <summary>El servidor rechaza una partida más larga que el tiempo que él ha medido. Si se enteró tarde del comienzo, se espera lo que falta.</summary>
+        public static float SecondsToWait(float time, float sinceRegistered) => Mathf.Max(0f, time - 2f - sinceRegistered);
+
+        public static void FinishRun(int level, int pulses, int detections, float time)
         {
             if (!Enabled) return;
-            int mine = ++submission; SetState(SubmitState.Sending);
-            string id = runLevel == level && starting != null ? await starting : null;
+            int mine = ++submission; SetState(SubmitState.Sending); var run = current != null && current.level == level ? current : new Run { level = level };
             // la partida se gasta aquí: un segundo intento en el mismo nivel pide otra
-            runId = null; runLevel = -1; starting = null;
-            if (string.IsNullOrEmpty(id)) { if (mine == submission) SetState(SubmitState.Offline); return; }
-            for (int attempt = 0; attempt < 3; attempt++)
+            run.finishing = true; current = null; lastFinish = Submit(run, mine, pulses, detections, time, lastFinish);
+        }
+
+        /// <summary>Sigue en segundo plano aunque se pase al siguiente nivel: solo la pantalla deja de actualizarse. Nunca lanza excepciones.</summary>
+        static async Task Submit(Run run, int mine, int pulses, int detections, float time, Task previous)
+        {
+            await previous; bool maybeSent = false;
+            for (int attempt = 0; attempt < 4; attempt++)
             {
                 try
                 {
-                    var r = await client.FinishRun(id, pulses, detections, time); if (mine != submission) return;
-                    if (!r.Accepted && attempt > 0 && r.Reason == "partida") { SetState(SubmitState.None); return; }   // el primer envío llegó y solo se perdió la respuesta
+                    if (run.start != null) await run.start;
+                    if (string.IsNullOrEmpty(run.id)) { Register(run, 2); if (string.IsNullOrEmpty(await run.start)) break; }
+                    float wait = SecondsToWait(time, Time.realtimeSinceStartup - run.registered); if (wait > 0f) await Awaitable.WaitForSecondsAsync(wait);
+                    var r = await client.FinishRun(run.id, pulses, detections, time);
+                    if (!r.Accepted && r.Reason == "partida")
+                    {
+                        if (maybeSent) { if (mine == submission) SetState(SubmitState.None); return; }   // un envío anterior llegó y solo se perdió la respuesta
+                        run.id = null; run.start = null; continue;
+                    }
+                    if (mine != submission) return;
                     Points = r.Points; LevelRank = r.LevelRank; LevelBest = r.LevelBest; NewRecord = r.NewRecord; League = r.LevelTier; SetState(r.Accepted ? SubmitState.Done : SubmitState.Rejected);
-                    if (r.Accepted) await FindRival(level, mine); return;
+                    if (r.Accepted) _ = FindRival(run.level, mine); return;
                 }
-                catch (Exception e) { Quiet(e); }
-                await Awaitable.WaitForSecondsAsync(1.5f * (attempt + 1)); if (mine != submission) return;
+                catch (Exception e) { Quiet(e); maybeSent = true; }
+                await Awaitable.WaitForSecondsAsync(1.5f * (attempt + 1));
             }
-            SetState(SubmitState.Offline);
+            if (mine == submission) SetState(SubmitState.Offline);
         }
 
         static async Task FindRival(int level, int mine)
